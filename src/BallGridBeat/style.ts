@@ -13,12 +13,12 @@ const ballGridBeat = keyframes({
 
 export default (color?: string) => ({
   ...ballGrid(),
-  width: (parseInt(BALL_SIZE, 10) * 3) + parseInt(MARGIN, 10) * 6,
+  width: parseInt(BALL_SIZE, 10) * 3 + parseInt(MARGIN, 10) * 6,
   ' > div': {
     ...balls(color),
     ...globalAnimation(),
     display: 'inline-block',
-    float: 'left' as 'left',
+    float: 'left' as const,
     animationName: ballGridBeat,
     animationIterationCount: 'infinite',
     animationDelay: '0',

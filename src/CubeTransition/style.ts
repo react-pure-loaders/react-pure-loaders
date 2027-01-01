@@ -21,7 +21,7 @@ const ballBeat = keyframes({
 });
 
 export default (color?: string) => ({
-  position: 'relative' as 'relative',
+  position: 'relative' as const,
   transform: `translate(-${parseInt(amount, 10) / 2}, -${parseInt(amount, 10) / 2})`,
   ' > div': {
     ...globalAnimation(),
@@ -29,7 +29,7 @@ export default (color?: string) => ({
     backgroundColor: color || PRIMARY_COLOR,
     height: size,
     left: '-5px',
-    position: 'absolute' as 'absolute',
+    position: 'absolute' as const,
     top: '-5px',
     width: size,
 

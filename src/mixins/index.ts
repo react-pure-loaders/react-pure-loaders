@@ -1,11 +1,5 @@
-import {
-  BALL_SIZE,
-  LINE_HEIGHT,
-  LINE_WIDTH,
-  MARGIN,
-  PRIMARY_COLOR,
-} from '../variables';
-import { Grid } from '../types';
+import type { Grid } from '../types';
+import { BALL_SIZE, LINE_HEIGHT, LINE_WIDTH, MARGIN, PRIMARY_COLOR } from '../variables';
 
 export const globalBg = (color?: string) => ({
   backgroundColor: color || PRIMARY_COLOR,
@@ -29,17 +23,27 @@ export const lines = (color?: string) => ({
   ...globalBg(color),
 });
 
-export function ballGrid() {
-  let i = 1;
-  const grid: Grid = {};
-  for (; i < 10; i += 1) {
-    const delay = ((parseInt((Math.random() * 100).toString(), 10) / 100) - 0.2);
-    const duration = ((parseInt((Math.random() * 100).toString(), 10) / 100) + 0.6);
+// Fixed offsets that look random. Calling Math.random() while rendering would restart the
+// animations on every re-render and cause hydration mismatches with server-rendered markup.
+const GRID_TIMINGS = [
+  { delay: 0.22, duration: 1.28 },
+  { delay: -0.06, duration: 0.87 },
+  { delay: 0.57, duration: 1.45 },
+  { delay: 0.03, duration: 1.12 },
+  { delay: 0.71, duration: 0.69 },
+  { delay: -0.17, duration: 1.53 },
+  { delay: 0.38, duration: 0.94 },
+  { delay: 0.64, duration: 1.36 },
+  { delay: 0.11, duration: 0.76 },
+];
 
-    grid[` > div:nth-of-type(${i})`] = {
+export function ballGrid() {
+  const grid: Grid = {};
+  GRID_TIMINGS.forEach(({ delay, duration }, i) => {
+    grid[` > div:nth-of-type(${i + 1})`] = {
       animationDelay: `${delay}s`,
       animationDuration: `${duration}s`,
     };
-  }
+  });
   return grid;
 }

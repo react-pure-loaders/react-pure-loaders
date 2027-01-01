@@ -1,7 +1,7 @@
 import { keyframes } from '@emotion/react';
 import { balls, globalAnimation } from '../mixins';
+import type { Grid } from '../types';
 import delay from '../utilities';
-import { Grid } from '../types';
 
 const radius = '25px';
 
@@ -13,7 +13,6 @@ const ballSpinFade = keyframes({
   '50%': {
     opacity: 0.3,
     transform: 'scale(0.4)',
-
   },
 });
 
@@ -22,7 +21,7 @@ function ballSpinFadeLoader() {
   let i = 1;
   const grid: Grid = {};
   for (; i < 9; i += 1) {
-    const quarter = (parseInt(radius, 10) / 2) + (parseInt(radius, 10) / 5.5);
+    const quarter = parseInt(radius, 10) / 2 + parseInt(radius, 10) / 5.5;
 
     if (i === 1) {
       grid[`> div:nth-of-type(${i})`] = {
@@ -81,11 +80,11 @@ function ballSpinFadeLoader() {
 export default (color?: string) => ({
   ...ballSpinFadeLoader(),
   left: '-10px',
-  position: 'relative' as 'relative',
+  position: 'relative' as const,
   top: '-10px',
   ' > div': {
     ...balls(color),
     ...globalAnimation(),
-    position: 'absolute' as 'absolute',
+    position: 'absolute' as const,
   },
 });

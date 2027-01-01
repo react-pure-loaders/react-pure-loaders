@@ -15,7 +15,7 @@ const rotate = keyframes({
 });
 
 export default (color?: string) => ({
-  position: 'relative' as 'relative',
+  position: 'relative' as const,
   ' > div': {
     ...globalAnimation(),
     animation: `${rotate} 1s 0s ease-in-out infinite`,
@@ -25,15 +25,14 @@ export default (color?: string) => ({
     borderTopColor: 'transparent',
     height: '35px',
     left: '-20px',
-    position: 'absolute' as 'absolute',
+    position: 'absolute' as const,
     top: '-20px',
     width: '35px',
 
     '&:last-child': {
       animationDirection: 'reverse',
       animationDuration: '0.5s',
-      borderColor: `${color || PRIMARY_COLOR} transparent ${color
-        || PRIMARY_COLOR} transparent`,
+      borderColor: `${color || PRIMARY_COLOR} transparent ${color || PRIMARY_COLOR} transparent`,
       display: 'inline-block',
       height: '15px',
       left: '-10px',

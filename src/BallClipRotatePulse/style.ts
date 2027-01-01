@@ -24,7 +24,7 @@ const scale = keyframes({
 });
 
 export default (color?: string) => ({
-  position: 'relative' as 'relative',
+  position: 'relative' as const,
   transform: 'translateY(-15px)',
 
   ' > div': {
@@ -32,7 +32,7 @@ export default (color?: string) => ({
     ...globalAnimation(),
     borderRadius: '100%',
     left: '0px',
-    position: 'absolute' as 'absolute',
+    position: 'absolute' as const,
     top: '0px',
 
     '&:first-of-type': {
@@ -49,11 +49,10 @@ export default (color?: string) => ({
       animationDuration: '1s',
       background: 'transparent',
       border: '2px solid',
-      borderColor: `${color || PRIMARY_COLOR} transparent ${color
-        || PRIMARY_COLOR} transparent`,
+      borderColor: `${color || PRIMARY_COLOR} transparent ${color || PRIMARY_COLOR} transparent`,
       height: '30px',
       left: '-16px',
-      position: 'absolute' as 'absolute',
+      position: 'absolute' as const,
       top: '-2px',
       width: '30px',
     },

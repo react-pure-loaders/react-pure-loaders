@@ -22,7 +22,10 @@ export { default as BallSpinLoader } from './BallSpinLoader';
 export { default as BallTrianglePath } from './BallTrianglePath';
 export { default as BallZigZag } from './BallZigZag';
 export { default as BallZigZagDeflect } from './BallZigZagDeflect';
-
+/**
+ * Misc
+ */
+export { default as CubeTransition } from './CubeTransition';
 /**
  * Lines
  */
@@ -32,12 +35,9 @@ export { default as LineScalePulseOut } from './LineScalePulseOut';
 export { default as LineScalePulseOutRapid } from './LineScalePulseOutRapid';
 export { default as LineScaleRandom } from './LineScaleRandom';
 export { default as LineSpinFadeLoader } from './LineSpinFadeLoader';
-
-/**
- * Misc
- */
-export { default as CubeTransition } from './CubeTransition';
 export { default as Pacman } from './Pacman';
 export { default as SemiCircleSpin } from './SemiCircleSpin';
 export { default as SquareSpin } from './SquareSpin';
 export { default as TriangleSkewSpin } from './TriangleSkewSpin';
+
+export type { BaseProps } from './types';

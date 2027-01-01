@@ -1,7 +1,7 @@
 import { keyframes } from '@emotion/react';
 import { balls, globalAnimation } from '../mixins';
+import type { Grid } from '../types';
 import delay from '../utilities';
-import { Grid } from '../types';
 
 const size = '60px';
 
@@ -34,7 +34,7 @@ export function ballScale() {
 
 export default (color?: string) => ({
   ...ballScale(),
-  position: 'relative' as 'relative',
+  position: 'relative' as const,
   transform: `translateY(-${size} / 2)`,
   ' > div': {
     ...balls(color),
@@ -44,7 +44,7 @@ export default (color?: string) => ({
     left: '-30px',
     margin: '0',
     opacity: 0,
-    position: 'absolute' as 'absolute',
+    position: 'absolute' as const,
     top: '0px',
     width: size,
   },

@@ -1,8 +1,8 @@
 import { keyframes } from '@emotion/react';
 import { globalAnimation } from '../mixins';
+import type { Grid } from '../types';
 import delay from '../utilities';
 import { PRIMARY_COLOR } from '../variables';
-import { Grid } from '../types';
 
 const size = '50px';
 const ballScaleRippleMultiple = keyframes({
@@ -34,7 +34,7 @@ function ballScaleRipple() {
 
 export default (color?: string) => ({
   ...ballScaleRipple(),
-  position: 'relative' as 'relative',
+  position: 'relative' as const,
   transform: `translateY(-${parseInt(size, 10) / 2})`,
   ' > div': {
     ...globalAnimation(),
@@ -43,9 +43,8 @@ export default (color?: string) => ({
     borderRadius: '100%',
     height: size,
     left: '-26px',
-    position: 'absolute' as 'absolute',
+    position: 'absolute' as const,
     top: '-2px',
     width: size,
-
   },
 });

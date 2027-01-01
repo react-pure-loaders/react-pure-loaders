@@ -14,22 +14,21 @@ const rotate = keyframes({
 });
 
 export default (color?: string) => ({
-  position: 'relative' as 'relative',
+  position: 'relative' as const,
   ' > div': {
     ...balls(color),
     ...globalAnimation(),
-    position: 'relative' as 'relative',
+    position: 'relative' as const,
 
     '&:first-of-type': {
       animation: `${rotate} 1s 0s cubic-bezier(.7,-.13,.22,.86) infinite`,
-
     },
 
     '&:before, &:after': {
       ...balls(color),
-      content: '\'\'',
+      content: "''",
       opacity: 0.8,
-      position: 'absolute' as 'absolute',
+      position: 'absolute' as const,
     },
 
     '&:before': {

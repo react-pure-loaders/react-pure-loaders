@@ -9,9 +9,7 @@ yarn-error.log*
 coverage
 
 # Compiled source
-build
-storybook-static
-public
+dist
 
 # Dependency directories
 node_modules/
@@ -25,6 +23,3 @@ package-lock.json
 # MacOS
 .DS_Store
 
-# Opt In
-.opt-in
-.opt-out

@@ -1,65 +1,47 @@
 # Contributing
 
-Thanks for being willing to contribute!
+Thanks for being willing to contribute! If this is your first pull request, this free series is a
+good start: [How to Contribute to an Open Source Project on GitHub][egghead].
 
-**Working on your first Pull Request?** You can learn how from this _free_ series
-[How to Contribute to an Open Source Project on GitHub][egghead]
+## Setup
 
-## Project setup
+The Node.js and pnpm versions are pinned in `mise.toml`. With [mise](https://mise.jdx.dev) installed:
 
-1. Fork and clone the repo
-2. `$ npm setup` to install global dependencies
-2. `$ npm install` to install dependencies
-3. `$ npm run verify` to validate you've got it working
-4. Create a branch for your PR
-
-## Add yourself as a contributor
-
-This project follows the [all contributors][all-contributors] specification. To add yourself to the table of
-contributors on the README.md, please use the automated script as part of your PR:
-
-```console
-npm run contributors:add
+```sh
+mise install
+pnpm install
 ```
 
-Follow the prompt. If you've already added yourself to the list and are making a new type of contribution, you can run
-it again and select the added contribution type.
+## Checks
 
-## Committing and Pushing changes
+CI runs all of these on every pull request:
 
-This project uses [`semantic-release`][semantic-release] to do automatic releases and generate a changelog based on the
-commit history. So we follow [a convention][convention] for commit messages. Please follow this convention for your
-commit messages.
-
-You can use `commitizen` to help you to follow [the convention][convention]
-
-Once you are ready to commit the changes, please use the below commands
-
-1. `git add <files to be comitted>`
-2. `$ npm run commit` or `git cz`
-
-... and follow the instruction of the interactive prompt.
-
-### opt into git hooks
-
-There are git hooks set up with this project that are automatically installed when you install dependencies. They're
-really handy, but are turned off by default (so as to not hinder new contributors). You can opt into these by creating
-a file called `.opt-in` at the root of the project and putting this inside:
-
-```
-commit-msg
-pre-commit
+```sh
+pnpm check          # lint and formatting (pnpm check:fix to apply fixes)
+pnpm typecheck
+pnpm test           # pnpm test:watch while developing
+pnpm build
+pnpm check:package  # validates the built package, run after pnpm build
 ```
 
-## Help needed
+If you change an animation on purpose, update its snapshot with `pnpm test -u`.
 
-Please checkout the [ROADMAP.md][roadmap] and raise an issue to discuss
-any of the items in the want to do or might do list.
+## Adding a loader
 
-Also, please watch the repo and respond to questions/bug reports/feature requests! Thanks!
+1. Create `src/<Name>/index.tsx` and `src/<Name>/style.ts`, using an existing loader as a template.
+2. Export it from `src/index.ts`. The tests in `test/loaders.test.tsx` pick it up from there; only the
+   expected number of loaders needs changing.
+3. Add it to the list in `README.md`.
 
-[egghead]: https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github
-[semantic-release]: https://npmjs.com/package/semantic-release
-[convention]: https://github.com/conventional-changelog/conventional-changelog-angular/blob/ed32559941719a130bb0327f886d6a32a8cbc2ba/convention.md
-[all-contributors]: https://github.com/kentcdodds/all-contributors
-[roadmap]: ./other/ROADMAP.md
+## Commit messages and releases
+
+Merging to `master` publishes to npm automatically through [semantic-release][semantic-release], and the
+commit messages decide the version:
+
+- `fix: ...` releases a patch
+- `feat: ...` releases a minor
+- a `BREAKING CHANGE: ...` footer releases a major
+- `chore: ...`, `docs: ...`, `ci: ...` and the like release nothing
+
+[egghead]: https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github
+[semantic-release]: https://semantic-release.gitbook.io

@@ -1,7 +1,7 @@
 import { keyframes } from '@emotion/react';
 import { balls, globalAnimation } from '../mixins';
+import type { Grid } from '../types';
 import { PRIMARY_COLOR } from '../variables';
-import { Grid } from '../types';
 
 const amount = '50px';
 
@@ -59,7 +59,7 @@ function ballTrianglePath() {
 
 export default (color?: string) => ({
   ...ballTrianglePath(),
-  position: 'relative' as 'relative',
+  position: 'relative' as const,
   transform: `translate(-${parseInt(amount, 10) / 1.667}px, -${parseInt(amount, 10) / 1.333}px)`,
   ' > div': {
     ...balls(color),
@@ -67,7 +67,7 @@ export default (color?: string) => ({
     border: `1px solid ${color || PRIMARY_COLOR}`,
     borderRadius: '100%',
     height: '10px',
-    position: 'absolute' as 'absolute',
+    position: 'absolute' as const,
     width: '10px',
 
     '&:nth-of-type(1)': {

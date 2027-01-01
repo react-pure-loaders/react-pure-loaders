@@ -16,9 +16,8 @@ const ballGridPulse = keyframes({
   },
 });
 
-
 export default (color?: string) => ({
-  width: (parseInt(BALL_SIZE, 10) * 3) + parseInt(MARGIN, 10) * 6,
+  width: parseInt(BALL_SIZE, 10) * 3 + parseInt(MARGIN, 10) * 6,
   ' > div': {
     ...balls(color),
     ...globalAnimation(),
@@ -26,7 +25,7 @@ export default (color?: string) => ({
     animationIterationCount: 'infinite',
     animationName: ballGridPulse,
     display: 'inline-block',
-    float: 'left' as 'left',
+    float: 'left' as const,
   },
   ...ballGrid(),
 });

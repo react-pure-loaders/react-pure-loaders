@@ -1,7 +1,7 @@
 import { keyframes } from '@emotion/react';
 import { globalAnimation, lines } from '../mixins';
+import type { Grid } from '../types';
 import delay from '../utilities';
-import { Grid } from '../types';
 
 const ballBeat = keyframes({
   '0%': {

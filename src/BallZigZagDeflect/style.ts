@@ -46,14 +46,14 @@ const ballZagDeflect = keyframes({
 });
 
 export default (color?: string) => ({
-  position: 'relative' as 'relative',
+  position: 'relative' as const,
   transform: `translate(-${parseInt(amount, 10) / 2}px, -${parseInt(amount, 10) / 2}px)`,
   ' > div': {
     ...balls(color),
     ...globalAnimation(),
     left: '-7px',
-    marginLeft: (parseInt(amount, 10) / 2),
-    position: 'absolute' as 'absolute',
+    marginLeft: parseInt(amount, 10) / 2,
+    position: 'absolute' as const,
     top: '4px',
 
     '&:first-of-type': {
