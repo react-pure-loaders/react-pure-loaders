@@ -19,19 +19,19 @@ describe('<BallScaleMultiple>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('BallScaleMultiple should have default color', () => {
+  test('BallScaleMultiple should have default color', () => {
     const { container } = render(<BallScaleMultiple loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
-      target: '> div',
+      target: '>div',
     });
   });
 
-  test.skip('BallScaleMultiple should have given color', () => {
+  test('BallScaleMultiple should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<BallScaleMultiple color={color} loading={true} />);
 
-    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '>div' });
   });
 
   test('BallScaleMultiple should have no children', () => {

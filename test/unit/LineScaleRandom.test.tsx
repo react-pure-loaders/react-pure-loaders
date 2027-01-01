@@ -27,19 +27,19 @@ describe('<LineScaleRandom>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('LineScaleRandom should have default color', () => {
+  test('LineScaleRandom should have default color', () => {
     const { container } = render(<LineScaleRandom loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
-      target: '> div',
+      target: '>div',
     });
   });
 
-  test.skip('LineScaleRandom should have given color', () => {
+  test('LineScaleRandom should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<LineScaleRandom color={color} loading={true} />);
 
-    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '>div' });
   });
 
   test('LineScaleRandom should have no children', () => {

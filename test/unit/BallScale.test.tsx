@@ -19,19 +19,19 @@ describe('<BallScale>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('BallScale should have default color', () => {
+  test('BallScale should have default color', () => {
     const { container } = render(<BallScale loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
-      target: '> div',
+      target: '>div',
     });
   });
 
-  test.skip('BallScale should have given color', () => {
+  test('BallScale should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<BallScale color={color} loading={true} />);
 
-    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '>div' });
   });
 
   test('BallScale should have no children', () => {

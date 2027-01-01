@@ -19,20 +19,20 @@ describe('<TriangleSkewSpin>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('TriangleSkewSpin should have default color', () => {
+  test('TriangleSkewSpin should have default color', () => {
     const { container } = render(<TriangleSkewSpin loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('border-bottom', `20px solid ${PRIMARY_COLOR}`, {
-      target: '> div',
+      target: '>div',
     });
   });
 
-  test.skip('TriangleSkewSpin should have given color', () => {
+  test('TriangleSkewSpin should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<TriangleSkewSpin color={color} loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('border-bottom', `20px solid ${color}`, {
-      target: '> div',
+      target: '>div',
     });
   });
 

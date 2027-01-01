@@ -19,19 +19,19 @@ describe('<BallTrianglePath>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('BallTrianglePath should have default color', () => {
+  test('BallTrianglePath should have default color', () => {
     const { container } = render(<BallTrianglePath loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
-      target: '> div',
+      target: '>div',
     });
   });
 
-  test.skip('BallTrianglePath should have given color', () => {
+  test('BallTrianglePath should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<BallTrianglePath color={color} loading={true} />);
 
-    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '>div' });
   });
 
   test('BallTrianglePath should have no children', () => {

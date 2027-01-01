@@ -5,8 +5,7 @@ import React from 'react';
 import '@testing-library/jest-dom';
 
 import BallBeat from '../../src/BallBeat';
-
-// import { PRIMARY_COLOR } from '../../src/variables';
+import { PRIMARY_COLOR } from '../../src/variables';
 
 expect.extend(matchers);
 
@@ -21,19 +20,19 @@ describe('<BallBeat>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('BallBeat should have default color', () => {
+  test('BallBeat should have default color', () => {
     const { container } = render(<BallBeat loading={true} />);
 
-    console.log(container.firstChild);
-
-    expect(container.firstChild).toHaveStyleRule('height', 15);
+    expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
+      target: '>div',
+    });
   });
 
-  test.skip('BallBeat should have given color', () => {
+  test('BallBeat should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<BallBeat color={color} loading={true} />);
 
-    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '>div' });
   });
 
   test('BallBeat should have no children', () => {

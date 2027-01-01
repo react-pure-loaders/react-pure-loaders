@@ -19,19 +19,19 @@ describe('<LineSpinFadeLoader>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('LineSpinFadeLoader should have default color', () => {
+  test('LineSpinFadeLoader should have default color', () => {
     const { container } = render(<LineSpinFadeLoader loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
-      target: '> div',
+      target: '>div',
     });
   });
 
-  test.skip('LineSpinFadeLoader should have given color', () => {
+  test('LineSpinFadeLoader should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<LineSpinFadeLoader color={color} loading={true} />);
 
-    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '>div' });
   });
 
   test('LineSpinFadeLoader should have no children', () => {

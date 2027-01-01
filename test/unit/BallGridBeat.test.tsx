@@ -27,19 +27,19 @@ describe('<BallGridBeat>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('BallGridBeat should have default color', () => {
+  test('BallGridBeat should have default color', () => {
     const { container } = render(<BallGridBeat loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
-      target: '> div',
+      target: '>div',
     });
   });
 
-  test.skip('BallGridBeat should have given color', () => {
+  test('BallGridBeat should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<BallGridBeat color={color} loading={true} />);
 
-    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '>div' });
   });
 
   test('BallGridBeat should have no children', () => {

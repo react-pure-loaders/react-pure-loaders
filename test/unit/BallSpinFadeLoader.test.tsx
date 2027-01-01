@@ -19,19 +19,19 @@ describe('<BallSpinFadeLoader>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('BallSpinFadeLoader should have default color', () => {
+  test('BallSpinFadeLoader should have default color', () => {
     const { container } = render(<BallSpinFadeLoader loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
-      target: '> div',
+      target: '>div',
     });
   });
 
-  test.skip('BallSpinFadeLoader should have given color', () => {
+  test('BallSpinFadeLoader should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<BallSpinFadeLoader color={color} loading={true} />);
 
-    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '>div' });
   });
 
   test('BallSpinFadeLoader should have no children', () => {
