@@ -1,12 +1,12 @@
 export interface BaseProps {
-    color?: string;
-    loading?: boolean;
+  color?: string;
+  loading?: boolean;
 }
 
 export interface Grid {
-    [id: string]: object;
+  [id: string]: object;
 }
 
 export interface Pulse {
-    [id: string]: object;
+  [id: string]: object;
 }

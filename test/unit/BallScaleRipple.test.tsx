@@ -1,8 +1,7 @@
-import React from 'react';
-import Chance from 'chance';
 import { matchers } from '@emotion/jest';
-import { render, cleanup } from '@testing-library/react';
-
+import { cleanup, render } from '@testing-library/react';
+import Chance from 'chance';
+import React from 'react';
 
 import BallScaleRipple from '../../src/BallScaleRipple';
 import { PRIMARY_COLOR } from '../../src/variables';
@@ -12,36 +11,40 @@ expect.extend(matchers);
 const chance = new Chance();
 
 describe('<BallScaleRipple>', () => {
-    afterEach(cleanup);
+  afterEach(cleanup);
 
-    test('BallScaleRipple should match snapshot', () => {
-        const { container } = render(<BallScaleRipple loading={true}/>);
+  test('BallScaleRipple should match snapshot', () => {
+    const { container } = render(<BallScaleRipple loading={true} />);
 
-        expect(container.firstChild).toMatchSnapshot();
+    expect(container.firstChild).toMatchSnapshot();
+  });
+
+  test.skip('BallScaleRipple should have default color', () => {
+    const { container } = render(<BallScaleRipple loading={true} />);
+
+    expect(container.firstChild).toHaveStyleRule('border', `2px solid ${PRIMARY_COLOR}`, {
+      target: '> div',
     });
+  });
 
-    test.skip('BallScaleRipple should have default color', () => {
-        const { container } = render(<BallScaleRipple loading={true}/>);
+  test.skip('BallScaleRipple should have given color', () => {
+    const color = chance.color({ format: 'hex' });
+    const { container } = render(<BallScaleRipple color={color} loading={true} />);
 
-        expect(container.firstChild).toHaveStyleRule('border', `2px solid ${PRIMARY_COLOR}`, { target: '> div' });
+    expect(container.firstChild).toHaveStyleRule('border', `2px solid ${color}`, {
+      target: '> div',
     });
+  });
 
-    test.skip('BallScaleRipple should have given color', () => {
-        const color = chance.color({ format: 'hex' });
-        const { container } = render(<BallScaleRipple color={color} loading={true}/>);
+  test('BallScaleRipple should have no children', () => {
+    const { container } = render(<BallScaleRipple loading={false} />);
 
-        expect(container.firstChild).toHaveStyleRule('border', `2px solid ${color}`, { target: '> div' });
-    });
+    expect(container.firstChild).toBeNull();
+  });
 
-    test('BallScaleRipple should have no children', () => {
-        const { container } = render(<BallScaleRipple loading={false}/>);
+  test('BallScaleRipple should have three children', () => {
+    const { container } = render(<BallScaleRipple loading={true} />);
 
-        expect(container.firstChild).toBeNull();
-    });
-
-    test('BallScaleRipple should have three children', () => {
-        const { container } = render(<BallScaleRipple loading={true}/>);
-
-        expect(container.querySelectorAll('div')).toHaveLength(2);
-    });
+    expect(container.querySelectorAll('div')).toHaveLength(2);
+  });
 });

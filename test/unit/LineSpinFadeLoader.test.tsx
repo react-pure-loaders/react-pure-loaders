@@ -1,8 +1,7 @@
-import React from 'react';
-import Chance from 'chance';
 import { matchers } from '@emotion/jest';
-import { render, cleanup } from '@testing-library/react';
-
+import { cleanup, render } from '@testing-library/react';
+import Chance from 'chance';
+import React from 'react';
 
 import LineSpinFadeLoader from '../../src/LineSpinFadeLoader';
 import { PRIMARY_COLOR } from '../../src/variables';
@@ -12,36 +11,38 @@ expect.extend(matchers);
 const chance = new Chance();
 
 describe('<LineSpinFadeLoader>', () => {
-    afterEach(cleanup);
+  afterEach(cleanup);
 
-    test('LineSpinFadeLoader should match snapshot', () => {
-        const { container } = render(<LineSpinFadeLoader loading={true}/>);
+  test('LineSpinFadeLoader should match snapshot', () => {
+    const { container } = render(<LineSpinFadeLoader loading={true} />);
 
-        expect(container.firstChild).toMatchSnapshot();
+    expect(container.firstChild).toMatchSnapshot();
+  });
+
+  test.skip('LineSpinFadeLoader should have default color', () => {
+    const { container } = render(<LineSpinFadeLoader loading={true} />);
+
+    expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
+      target: '> div',
     });
+  });
 
-    test.skip('LineSpinFadeLoader should have default color', () => {
-        const { container } = render(<LineSpinFadeLoader loading={true}/>);
+  test.skip('LineSpinFadeLoader should have given color', () => {
+    const color = chance.color({ format: 'hex' });
+    const { container } = render(<LineSpinFadeLoader color={color} loading={true} />);
 
-        expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, { target: '> div' });
-    });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+  });
 
-    test.skip('LineSpinFadeLoader should have given color', () => {
-        const color = chance.color({ format: 'hex' });
-        const { container } = render(<LineSpinFadeLoader color={color} loading={true}/>);
+  test('LineSpinFadeLoader should have no children', () => {
+    const { container } = render(<LineSpinFadeLoader loading={false} />);
 
-        expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
-    });
+    expect(container.firstChild).toBeNull();
+  });
 
-    test('LineSpinFadeLoader should have no children', () => {
-        const { container } = render(<LineSpinFadeLoader loading={false}/>);
+  test('LineSpinFadeLoader should have three children', () => {
+    const { container } = render(<LineSpinFadeLoader loading={true} />);
 
-        expect(container.firstChild).toBeNull();
-    });
-
-    test('LineSpinFadeLoader should have three children', () => {
-        const { container } = render(<LineSpinFadeLoader loading={true}/>);
-
-        expect(container.querySelectorAll('div')).toHaveLength(9);
-    });
+    expect(container.querySelectorAll('div')).toHaveLength(9);
+  });
 });

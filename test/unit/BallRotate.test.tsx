@@ -1,8 +1,7 @@
-import React from 'react';
-import Chance from 'chance';
 import { matchers } from '@emotion/jest';
-import { render, cleanup } from '@testing-library/react';
-
+import { cleanup, render } from '@testing-library/react';
+import Chance from 'chance';
+import React from 'react';
 
 import BallRotate from '../../src/BallRotate';
 import { PRIMARY_COLOR } from '../../src/variables';
@@ -12,36 +11,38 @@ expect.extend(matchers);
 const chance = new Chance();
 
 describe('<BallRotate>', () => {
-    afterEach(cleanup);
+  afterEach(cleanup);
 
-    test('BallRotate should match snapshot', () => {
-        const { container } = render(<BallRotate loading={true}/>);
+  test('BallRotate should match snapshot', () => {
+    const { container } = render(<BallRotate loading={true} />);
 
-        expect(container.firstChild).toMatchSnapshot();
+    expect(container.firstChild).toMatchSnapshot();
+  });
+
+  test.skip('BallRotate should have default color', () => {
+    const { container } = render(<BallRotate loading={true} />);
+
+    expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
+      target: '> div',
     });
+  });
 
-    test.skip('BallRotate should have default color', () => {
-        const { container } = render(<BallRotate loading={true}/>);
+  test.skip('BallRotate should have given color', () => {
+    const color = chance.color({ format: 'hex' });
+    const { container } = render(<BallRotate color={color} loading={true} />);
 
-        expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, { target: '> div' });
-    });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+  });
 
-    test.skip('BallRotate should have given color', () => {
-        const color = chance.color({ format: 'hex' });
-        const { container } = render(<BallRotate color={color} loading={true}/>);
+  test('BallRotate should have no children', () => {
+    const { container } = render(<BallRotate loading={false} />);
 
-        expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
-    });
+    expect(container.firstChild).toBeNull();
+  });
 
-    test('BallRotate should have no children', () => {
-        const { container } = render(<BallRotate loading={false}/>);
+  test('BallRotate should have three children', () => {
+    const { container } = render(<BallRotate loading={true} />);
 
-        expect(container.firstChild).toBeNull();
-    });
-
-    test('BallRotate should have three children', () => {
-        const { container } = render(<BallRotate loading={true}/>);
-
-        expect(container.querySelectorAll('div')).toHaveLength(2);
-    });
+    expect(container.querySelectorAll('div')).toHaveLength(2);
+  });
 });

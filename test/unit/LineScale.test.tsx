@@ -1,8 +1,7 @@
-import React from 'react';
-import Chance from 'chance';
 import { matchers } from '@emotion/jest';
-import { render, cleanup } from '@testing-library/react';
-
+import { cleanup, render } from '@testing-library/react';
+import Chance from 'chance';
+import React from 'react';
 
 import LineScale from '../../src/LineScale';
 import { PRIMARY_COLOR } from '../../src/variables';
@@ -12,36 +11,38 @@ expect.extend(matchers);
 const chance = new Chance();
 
 describe('<LineScale>', () => {
-    afterEach(cleanup);
+  afterEach(cleanup);
 
-    test('LineScale should match snapshot', () => {
-        const { container } = render(<LineScale loading={true}/>);
+  test('LineScale should match snapshot', () => {
+    const { container } = render(<LineScale loading={true} />);
 
-        expect(container.firstChild).toMatchSnapshot();
+    expect(container.firstChild).toMatchSnapshot();
+  });
+
+  test.skip('LineScale should have default color', () => {
+    const { container } = render(<LineScale loading={true} />);
+
+    expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
+      target: '> div',
     });
+  });
 
-    test.skip('LineScale should have default color', () => {
-        const { container } = render(<LineScale loading={true}/>);
+  test.skip('LineScale should have given color', () => {
+    const color = chance.color({ format: 'hex' });
+    const { container } = render(<LineScale color={color} loading={true} />);
 
-        expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, { target: '> div' });
-    });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+  });
 
-    test.skip('LineScale should have given color', () => {
-        const color = chance.color({ format: 'hex' });
-        const { container } = render(<LineScale color={color} loading={true}/>);
+  test('LineScale should have no children', () => {
+    const { container } = render(<LineScale loading={false} />);
 
-        expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
-    });
+    expect(container.firstChild).toBeNull();
+  });
 
-    test('LineScale should have no children', () => {
-        const { container } = render(<LineScale loading={false}/>);
+  test('LineScale should have three children', () => {
+    const { container } = render(<LineScale loading={true} />);
 
-        expect(container.firstChild).toBeNull();
-    });
-
-    test('LineScale should have three children', () => {
-        const { container } = render(<LineScale loading={true}/>);
-
-        expect(container.querySelectorAll('div')).toHaveLength(6);
-    });
+    expect(container.querySelectorAll('div')).toHaveLength(6);
+  });
 });

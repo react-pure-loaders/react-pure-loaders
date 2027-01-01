@@ -1,0 +1,15 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
+  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+  "files": { "includes": ["src/**", "test/**", "*.json", "*.jsonc", "*.ts"] },
+  "formatter": { "indentStyle": "space", "lineWidth": 100 },
+  "javascript": { "formatter": { "quoteStyle": "single" } },
+  "linter": {
+    "rules": {
+      "correctness": {
+        // Reports Emotion's `jsx` import, which only the @jsx comment uses. tsc finds unused imports.
+        "noUnusedImports": "off"
+      }
+    }
+  }
+}

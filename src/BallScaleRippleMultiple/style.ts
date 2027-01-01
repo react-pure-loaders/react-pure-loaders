@@ -1,8 +1,8 @@
 import { keyframes } from '@emotion/react';
 import { globalAnimation } from '../mixins';
+import type { Grid } from '../types';
 import delay from '../utilities';
 import { PRIMARY_COLOR } from '../variables';
-import { Grid } from '../types';
 
 const size = '50px';
 const ballScaleRippleMultiple = keyframes({
@@ -46,6 +46,5 @@ export default (color?: string) => ({
     position: 'absolute' as 'absolute',
     top: '-2px',
     width: size,
-
   },
 });

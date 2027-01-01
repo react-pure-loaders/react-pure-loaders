@@ -1,7 +1,7 @@
 import { keyframes } from '@emotion/react';
 import { balls, globalAnimation } from '../mixins';
+import type { Grid } from '../types';
 import { PRIMARY_COLOR } from '../variables';
-import { Grid } from '../types';
 
 const amount = '50px';
 

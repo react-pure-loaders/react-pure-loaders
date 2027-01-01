@@ -1,7 +1,7 @@
 import { keyframes } from '@emotion/react';
 import { balls, globalAnimation } from '../mixins';
+import type { Grid } from '../types';
 import delay from '../utilities';
-import { Grid } from '../types';
 
 const size = '60px';
 

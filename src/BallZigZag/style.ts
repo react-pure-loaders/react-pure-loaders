@@ -34,7 +34,7 @@ export default (color?: string) => ({
     ...balls(color),
     ...globalAnimation(),
     left: '-7px',
-    marginLeft: (parseInt(amount, 10) / 2),
+    marginLeft: parseInt(amount, 10) / 2,
     position: 'absolute' as 'absolute',
     top: '4px',
 

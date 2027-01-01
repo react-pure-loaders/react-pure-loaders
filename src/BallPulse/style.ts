@@ -1,7 +1,7 @@
 import { keyframes } from '@emotion/react';
 import { balls, globalAnimation } from '../mixins';
+import type { Pulse } from '../types';
 import delay from '../utilities';
-import { Pulse } from '../types';
 
 const scale = keyframes({
   '0%': {

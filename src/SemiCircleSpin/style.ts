@@ -25,7 +25,7 @@ export default (color?: string) => ({
   ' > div': {
     ...globalAnimation(),
     animation: `${spinRotate} 0.6s 0s infinite linear`,
-    backgroundImage: `linear-gradient(transparent 0%, transparent ${(100 - pos)}%, ${color || PRIMARY_COLOR} ${pos}%, ${color || PRIMARY_COLOR} 100%)`,
+    backgroundImage: `linear-gradient(transparent 0%, transparent ${100 - pos}%, ${color || PRIMARY_COLOR} ${pos}%, ${color || PRIMARY_COLOR} 100%)`,
     borderRadius: '100%',
     borderWidth: '0px',
     height: '100%',

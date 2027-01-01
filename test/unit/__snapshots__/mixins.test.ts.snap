@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`mixins mixins to match snapshot 1`] = `
+exports[`mixins > mixins to match snapshot 1`] = `
 {
   "ballGrid": [Function],
   "balls": [Function],

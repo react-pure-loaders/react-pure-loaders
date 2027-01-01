@@ -1,8 +1,7 @@
-import React from 'react';
-import Chance from 'chance';
 import { matchers } from '@emotion/jest';
-import { render, cleanup } from '@testing-library/react';
-
+import { cleanup, render } from '@testing-library/react';
+import Chance from 'chance';
+import React from 'react';
 
 import BallClipRotateMultiple from '../../src/BallClipRotateMultiple';
 import { PRIMARY_COLOR } from '../../src/variables';
@@ -12,64 +11,56 @@ expect.extend(matchers);
 const chance = new Chance();
 
 describe('<BallClipRotateMultiple>', () => {
-    afterEach(cleanup);
+  afterEach(cleanup);
 
-    test('BallClipRotateMultiple should match snapshot', () => {
-        const { container } = render(<BallClipRotateMultiple loading={true}/>);
+  test('BallClipRotateMultiple should match snapshot', () => {
+    const { container } = render(<BallClipRotateMultiple loading={true} />);
 
-        expect(container.firstChild).toMatchSnapshot();
+    expect(container.firstChild).toMatchSnapshot();
+  });
+
+  test.skip('BallClipRotateMultiple should have default color', () => {
+    const { container } = render(<BallClipRotateMultiple loading={true} />);
+
+    expect(container.firstChild).toHaveStyleRule('border', `2px solid ${PRIMARY_COLOR}`, {
+      target: '> div',
     });
+    // TODO
+    // expect(container.firstChild).toHaveStyleRule(
+    //     'border-color',
+    //     `${PRIMARY_COLOR} transparent ${PRIMARY_COLOR} transparent`,
+    //     {
+    //         target: '> div &:last-child',
+    //     },
+    // );
+  });
 
-    test.skip('BallClipRotateMultiple should have default color', () => {
-        const { container } = render(<BallClipRotateMultiple loading={true}/>);
+  test.skip('BallClipRotateMultiple should have given color', () => {
+    const color = chance.color({ format: 'hex' });
+    const { container } = render(<BallClipRotateMultiple color={color} loading={true} />);
 
-        expect(container.firstChild).toHaveStyleRule(
-            'border',
-            `2px solid ${PRIMARY_COLOR}`,
-            {
-                target: '> div',
-            },
-        );
-        // TODO
-        // expect(container.firstChild).toHaveStyleRule(
-        //     'border-color',
-        //     `${PRIMARY_COLOR} transparent ${PRIMARY_COLOR} transparent`,
-        //     {
-        //         target: '> div &:last-child',
-        //     },
-        // );
+    expect(container.firstChild).toHaveStyleRule('border', `2px solid ${color}`, {
+      target: '> div',
     });
+    // TODO
+    // expect(container.firstChild).toHaveStyleRule(
+    //     'border-color',
+    //     `${color} transparent ${color} transparent`,
+    //     {
+    //         target: '> div &:last-child',
+    //     },
+    // );
+  });
 
-    test.skip('BallClipRotateMultiple should have given color', () => {
-        const color = chance.color({ format: 'hex' });
-        const { container } = render(<BallClipRotateMultiple color={color} loading={true}/>);
+  test('BallClipRotateMultiple should have no children', () => {
+    const { container } = render(<BallClipRotateMultiple loading={false} />);
 
-        expect(container.firstChild).toHaveStyleRule(
-            'border',
-            `2px solid ${color}`,
-            {
-                target: '> div',
-            },
-        );
-        // TODO
-        // expect(container.firstChild).toHaveStyleRule(
-        //     'border-color',
-        //     `${color} transparent ${color} transparent`,
-        //     {
-        //         target: '> div &:last-child',
-        //     },
-        // );
-    });
+    expect(container.firstChild).toBeNull();
+  });
 
-    test('BallClipRotateMultiple should have no children', () => {
-        const { container } = render(<BallClipRotateMultiple loading={false}/>);
+  test('BallClipRotateMultiple should have three children', () => {
+    const { container } = render(<BallClipRotateMultiple loading={true} />);
 
-        expect(container.firstChild).toBeNull();
-    });
-
-    test('BallClipRotateMultiple should have three children', () => {
-        const { container } = render(<BallClipRotateMultiple loading={true}/>);
-
-        expect(container.querySelectorAll('div')).toHaveLength(3);
-    });
+    expect(container.querySelectorAll('div')).toHaveLength(3);
+  });
 });
