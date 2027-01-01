@@ -2,18 +2,16 @@ import { keyframes } from '@emotion/react';
 import { balls, globalAnimation } from '../mixins';
 import { PRIMARY_COLOR } from '../variables';
 
-const ballBeat = keyframes(
-  {
-    '100%': {
-      opacity: 1,
-      transform: 'scale(1)',
-    },
-    '50%': {
-      opacity: 0.2,
-      transform: 'scale(0.75)',
-    },
+const ballBeat = keyframes({
+  '100%': {
+    opacity: 1,
+    transform: 'scale(1)',
   },
-);
+  '50%': {
+    opacity: 0.2,
+    transform: 'scale(0.75)',
+  },
+});
 
 export default (color?: string) => ({
   ' > div': {

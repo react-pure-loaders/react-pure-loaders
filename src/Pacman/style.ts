@@ -1,8 +1,8 @@
 import { keyframes } from '@emotion/react';
 import { balls } from '../mixins';
+import type { Grid } from '../types';
 import delay from '../utilities';
 import { PRIMARY_COLOR } from '../variables';
-import { Grid } from '../types';
 
 const size = '25px';
 
@@ -30,16 +30,14 @@ const rotatePacmanHalfDown = keyframes({
   },
 });
 
-const pacmanBalls = keyframes(
-  {
-    '100%': {
-      transform: `translate(-${4 * parseInt(size, 10)}px, -${parseInt(size, 10) / 4}px)`,
-    },
-    '75%': {
-      opacity: 0.7,
-    },
+const pacmanBalls = keyframes({
+  '100%': {
+    transform: `translate(-${4 * parseInt(size, 10)}px, -${parseInt(size, 10) / 4}px)`,
   },
-);
+  '75%': {
+    opacity: 0.7,
+  },
+});
 
 const pacmanDesign = (color?: string) => ({
   borderBottom: `${size} solid ${color || PRIMARY_COLOR}`,
@@ -78,7 +76,7 @@ export default (color?: string) => ({
     ...pacmanDesign(color),
     animation: `${rotatePacmanHalfDown} 0.5s 0s infinite`,
     left: '-30px',
-    marginTop: (-2 * parseInt(size, 10)),
+    marginTop: -2 * parseInt(size, 10),
     position: 'relative' as 'relative',
   },
 

@@ -1,7 +1,7 @@
-import React from 'react';
-import Chance from 'chance';
 import { matchers } from '@emotion/jest';
-import { render, cleanup } from '@testing-library/react';
+import { cleanup, render } from '@testing-library/react';
+import Chance from 'chance';
+import React from 'react';
 
 import BallClipRotate from '../../src/BallClipRotate';
 import { PRIMARY_COLOR } from '../../src/variables';
@@ -11,36 +11,36 @@ expect.extend(matchers);
 const chance = new Chance();
 
 describe('<BallClipRotate>', () => {
-    afterEach(cleanup);
+  afterEach(cleanup);
 
-    test('BallClipRotate should match snapshot', () => {
-        const { container } = render(<BallClipRotate loading={true}/>);
+  test('BallClipRotate should match snapshot', () => {
+    const { container } = render(<BallClipRotate loading={true} />);
 
-        expect(container.firstChild).toMatchSnapshot();
-    });
+    expect(container.firstChild).toMatchSnapshot();
+  });
 
-    test.skip('BallClipRotate should have default color', () => {
-        const { container } = render(<BallClipRotate loading={true}/>);
+  test.skip('BallClipRotate should have default color', () => {
+    const { container } = render(<BallClipRotate loading={true} />);
 
-        expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR);
-    });
+    expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR);
+  });
 
-    test.skip('BallClipRotate should have given color', () => {
-        const color = chance.color({ format: 'hex' });
-        const { container } = render(<BallClipRotate color={color} loading={true}/>);
+  test.skip('BallClipRotate should have given color', () => {
+    const color = chance.color({ format: 'hex' });
+    const { container } = render(<BallClipRotate color={color} loading={true} />);
 
-        expect(container.firstChild).toHaveStyleRule('background-color', color);
-    });
+    expect(container.firstChild).toHaveStyleRule('background-color', color);
+  });
 
-    test('BallClipRotate should have no children', () => {
-        const { container } = render(<BallClipRotate loading={false}/>);
+  test('BallClipRotate should have no children', () => {
+    const { container } = render(<BallClipRotate loading={false} />);
 
-        expect(container.firstChild).toBeNull();
-    });
+    expect(container.firstChild).toBeNull();
+  });
 
-    test('BallClipRotate should have three children', () => {
-        const { container } = render(<BallClipRotate loading={true}/>);
+  test('BallClipRotate should have three children', () => {
+    const { container } = render(<BallClipRotate loading={true} />);
 
-        expect(container.querySelectorAll('div')).toHaveLength(2);
-    });
+    expect(container.querySelectorAll('div')).toHaveLength(2);
+  });
 });

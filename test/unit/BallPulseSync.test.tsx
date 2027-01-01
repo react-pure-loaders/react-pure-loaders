@@ -1,8 +1,7 @@
-import React from 'react';
-import Chance from 'chance';
 import { matchers } from '@emotion/jest';
-import { render, cleanup } from '@testing-library/react';
-
+import { cleanup, render } from '@testing-library/react';
+import Chance from 'chance';
+import React from 'react';
 
 import BallPulseSync from '../../src/BallPulseSync';
 import { PRIMARY_COLOR } from '../../src/variables';
@@ -12,36 +11,38 @@ expect.extend(matchers);
 const chance = new Chance();
 
 describe('<BallPulseSync>', () => {
-    afterEach(cleanup);
+  afterEach(cleanup);
 
-    test('BallPulseSync should match snapshot', () => {
-        const { container } = render(<BallPulseSync loading={true}/>);
+  test('BallPulseSync should match snapshot', () => {
+    const { container } = render(<BallPulseSync loading={true} />);
 
-        expect(container.firstChild).toMatchSnapshot();
+    expect(container.firstChild).toMatchSnapshot();
+  });
+
+  test.skip('BallPulseSync should have default color', () => {
+    const { container } = render(<BallPulseSync loading={true} />);
+
+    expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
+      target: '> div',
     });
+  });
 
-    test.skip('BallPulseSync should have default color', () => {
-        const { container } = render(<BallPulseSync loading={true}/>);
+  test.skip('BallPulseSync should have given color', () => {
+    const color = chance.color({ format: 'hex' });
+    const { container } = render(<BallPulseSync color={color} loading={true} />);
 
-        expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, { target: '> div' });
-    });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+  });
 
-    test.skip('BallPulseSync should have given color', () => {
-        const color = chance.color({ format: 'hex' });
-        const { container } = render(<BallPulseSync color={color} loading={true}/>);
+  test('BallPulseSync should have no children', () => {
+    const { container } = render(<BallPulseSync loading={false} />);
 
-        expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
-    });
+    expect(container.firstChild).toBeNull();
+  });
 
-    test('BallPulseSync should have no children', () => {
-        const { container } = render(<BallPulseSync loading={false}/>);
+  test('BallPulseSync should have three children', () => {
+    const { container } = render(<BallPulseSync loading={true} />);
 
-        expect(container.firstChild).toBeNull();
-    });
-
-    test('BallPulseSync should have three children', () => {
-        const { container } = render(<BallPulseSync loading={true}/>);
-
-        expect(container.querySelectorAll('div')).toHaveLength(4);
-    });
+    expect(container.querySelectorAll('div')).toHaveLength(4);
+  });
 });

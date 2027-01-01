@@ -1,7 +1,7 @@
 import { keyframes } from '@emotion/react';
 import { globalAnimation, lines } from '../mixins';
+import type { Grid } from '../types';
 import delay from '../utilities';
-import { Grid } from '../types';
 
 const radius = '20px';
 
@@ -19,7 +19,7 @@ function lineSpinFadeLoader() {
   let i = 1;
   const grid: Grid = {};
   for (; i < 9; i += 1) {
-    const quarter = (parseInt(radius, 10) / 2) + (parseInt(radius, 10) / 5.5);
+    const quarter = parseInt(radius, 10) / 2 + parseInt(radius, 10) / 5.5;
 
     if (i === 1) {
       grid[`> div:nth-of-type(${i})`] = {

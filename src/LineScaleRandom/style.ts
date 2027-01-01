@@ -1,5 +1,5 @@
 import { keyframes } from '@emotion/react';
-import { globalAnimation, lines, ballGrid } from '../mixins';
+import { ballGrid, globalAnimation, lines } from '../mixins';
 
 const random = 0.5;
 

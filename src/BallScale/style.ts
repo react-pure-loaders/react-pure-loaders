@@ -1,17 +1,15 @@
 import { keyframes } from '@emotion/react';
 import { balls, globalAnimation } from '../mixins';
 
-const ballScale = keyframes(
-  {
-    '0%': {
-      transform: 'scale(0.0)',
-    },
-    '100%': {
-      opacity: 0,
-      transform: 'scale(1.0)',
-    },
+const ballScale = keyframes({
+  '0%': {
+    transform: 'scale(0.0)',
   },
-);
+  '100%': {
+    opacity: 0,
+    transform: 'scale(1.0)',
+  },
+});
 
 export default (color?: string) => ({
   ' > div': {

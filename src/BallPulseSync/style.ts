@@ -17,7 +17,7 @@ const ballPulseSync = keyframes({
 });
 
 interface Pulse {
-    [id: string]: object;
+  [id: string]: object;
 }
 
 export function ballPulse() {

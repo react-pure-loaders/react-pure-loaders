@@ -1,48 +1,48 @@
-import React from 'react';
-import Chance from 'chance';
 import { matchers } from '@emotion/jest';
-import { render, cleanup } from '@testing-library/react';
-
+import { cleanup, render } from '@testing-library/react';
+import Chance from 'chance';
+import React from 'react';
 
 import BallTrianglePath from '../../src/BallTrianglePath';
 import { PRIMARY_COLOR } from '../../src/variables';
-
 
 expect.extend(matchers);
 
 const chance = new Chance();
 
 describe('<BallTrianglePath>', () => {
-    afterEach(cleanup);
+  afterEach(cleanup);
 
-    test('BallTrianglePath should match snapshot', () => {
-        const { container } = render(<BallTrianglePath loading={true}/>);
+  test('BallTrianglePath should match snapshot', () => {
+    const { container } = render(<BallTrianglePath loading={true} />);
 
-        expect(container.firstChild).toMatchSnapshot();
+    expect(container.firstChild).toMatchSnapshot();
+  });
+
+  test.skip('BallTrianglePath should have default color', () => {
+    const { container } = render(<BallTrianglePath loading={true} />);
+
+    expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
+      target: '> div',
     });
+  });
 
-    test.skip('BallTrianglePath should have default color', () => {
-        const { container } = render(<BallTrianglePath loading={true}/>);
+  test.skip('BallTrianglePath should have given color', () => {
+    const color = chance.color({ format: 'hex' });
+    const { container } = render(<BallTrianglePath color={color} loading={true} />);
 
-        expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, { target: '> div' });
-    });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+  });
 
-    test.skip('BallTrianglePath should have given color', () => {
-        const color = chance.color({ format: 'hex' });
-        const { container } = render(<BallTrianglePath color={color} loading={true}/>);
+  test('BallTrianglePath should have no children', () => {
+    const { container } = render(<BallTrianglePath loading={false} />);
 
-        expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
-    });
+    expect(container.firstChild).toBeNull();
+  });
 
-    test('BallTrianglePath should have no children', () => {
-        const { container } = render(<BallTrianglePath loading={false}/>);
+  test('BallTrianglePath should have three children', () => {
+    const { container } = render(<BallTrianglePath loading={true} />);
 
-        expect(container.firstChild).toBeNull();
-    });
-
-    test('BallTrianglePath should have three children', () => {
-        const { container } = render(<BallTrianglePath loading={true}/>);
-
-        expect(container.querySelectorAll('div')).toHaveLength(4);
-    });
+    expect(container.querySelectorAll('div')).toHaveLength(4);
+  });
 });

@@ -22,12 +22,11 @@ export default (color?: string) => ({
 
     '&:first-of-type': {
       animation: `${rotate} 1s 0s cubic-bezier(.7,-.13,.22,.86) infinite`,
-
     },
 
     '&:before, &:after': {
       ...balls(color),
-      content: '\'\'',
+      content: "''",
       opacity: 0.8,
       position: 'absolute' as 'absolute',
     },
