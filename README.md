@@ -185,3 +185,7 @@ This project follows the [all-contributors][all-contributors] specification. Con
 [all-contributors]: https://github.com/kentcdodds/all-contributors
 [npm]: https://www.npmjs.com/
 [node]: https://nodejs.org
+
+## AI usage
+
+See [AI_USAGE.md](AI_USAGE.md).
