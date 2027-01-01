@@ -19,19 +19,19 @@ describe('<LineScale>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('LineScale should have default color', () => {
+  test('LineScale should have default color', () => {
     const { container } = render(<LineScale loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
-      target: '> div',
+      target: '>div',
     });
   });
 
-  test.skip('LineScale should have given color', () => {
+  test('LineScale should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<LineScale color={color} loading={true} />);
 
-    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '>div' });
   });
 
   test('LineScale should have no children', () => {

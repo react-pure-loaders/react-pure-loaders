@@ -19,37 +19,31 @@ describe('<BallClipRotateMultiple>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('BallClipRotateMultiple should have default color', () => {
+  test('BallClipRotateMultiple should have default color', () => {
     const { container } = render(<BallClipRotateMultiple loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('border', `2px solid ${PRIMARY_COLOR}`, {
-      target: '> div',
+      target: '>div',
     });
-    // TODO
-    // expect(container.firstChild).toHaveStyleRule(
-    //     'border-color',
-    //     `${PRIMARY_COLOR} transparent ${PRIMARY_COLOR} transparent`,
-    //     {
-    //         target: '> div &:last-child',
-    //     },
-    // );
+    expect(container.firstChild).toHaveStyleRule(
+      'border-color',
+      `${PRIMARY_COLOR} transparent ${PRIMARY_COLOR} transparent`,
+      { target: '>div:last-child' },
+    );
   });
 
-  test.skip('BallClipRotateMultiple should have given color', () => {
+  test('BallClipRotateMultiple should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<BallClipRotateMultiple color={color} loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('border', `2px solid ${color}`, {
-      target: '> div',
+      target: '>div',
     });
-    // TODO
-    // expect(container.firstChild).toHaveStyleRule(
-    //     'border-color',
-    //     `${color} transparent ${color} transparent`,
-    //     {
-    //         target: '> div &:last-child',
-    //     },
-    // );
+    expect(container.firstChild).toHaveStyleRule(
+      'border-color',
+      `${color} transparent ${color} transparent`,
+      { target: '>div:last-child' },
+    );
   });
 
   test('BallClipRotateMultiple should have no children', () => {

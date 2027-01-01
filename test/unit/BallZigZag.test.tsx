@@ -19,19 +19,19 @@ describe('<BallZigZag>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('BallZigZag should have default color', () => {
+  test('BallZigZag should have default color', () => {
     const { container } = render(<BallZigZag loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
-      target: '> div',
+      target: '>div',
     });
   });
 
-  test.skip('BallZigZag should have given color', () => {
+  test('BallZigZag should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<BallZigZag color={color} loading={true} />);
 
-    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '>div' });
   });
 
   test('BallZigZag should have no children', () => {

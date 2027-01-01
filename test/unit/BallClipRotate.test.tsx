@@ -19,17 +19,17 @@ describe('<BallClipRotate>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('BallClipRotate should have default color', () => {
+  test('BallClipRotate should have default color', () => {
     const { container } = render(<BallClipRotate loading={true} />);
 
-    expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR);
+    expect(container.firstChild).toHaveStyleRule('border', `2px solid ${PRIMARY_COLOR}`);
   });
 
-  test.skip('BallClipRotate should have given color', () => {
+  test('BallClipRotate should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<BallClipRotate color={color} loading={true} />);
 
-    expect(container.firstChild).toHaveStyleRule('background-color', color);
+    expect(container.firstChild).toHaveStyleRule('border', `2px solid ${color}`);
   });
 
   test('BallClipRotate should have no children', () => {

@@ -19,19 +19,19 @@ describe('<BallRotate>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('BallRotate should have default color', () => {
+  test('BallRotate should have default color', () => {
     const { container } = render(<BallRotate loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule('background-color', PRIMARY_COLOR, {
-      target: '> div',
+      target: '>div',
     });
   });
 
-  test.skip('BallRotate should have given color', () => {
+  test('BallRotate should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<BallRotate color={color} loading={true} />);
 
-    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '> div' });
+    expect(container.firstChild).toHaveStyleRule('background-color', color, { target: '>div' });
   });
 
   test('BallRotate should have no children', () => {

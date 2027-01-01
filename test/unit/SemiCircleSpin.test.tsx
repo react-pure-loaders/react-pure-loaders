@@ -19,27 +19,27 @@ describe('<SemiCircleSpin>', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  test.skip('SemiCircleSpin should have default color', () => {
+  test('SemiCircleSpin should have default color', () => {
     const { container } = render(<SemiCircleSpin loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule(
       'background-image',
-      `linear-gradient(transparent 0%,transparent 70%,${PRIMARY_COLOR} 30%,${PRIMARY_COLOR} 100%)`,
+      `linear-gradient(transparent 0%, transparent 70%, ${PRIMARY_COLOR} 30%, ${PRIMARY_COLOR} 100%)`,
       {
-        target: '> div',
+        target: '>div',
       },
     );
   });
 
-  test.skip('SemiCircleSpin should have given color', () => {
+  test('SemiCircleSpin should have given color', () => {
     const color = chance.color({ format: 'hex' });
     const { container } = render(<SemiCircleSpin color={color} loading={true} />);
 
     expect(container.firstChild).toHaveStyleRule(
       'background-image',
-      `linear-gradient(transparent 0%,transparent 70%,${color} 30%,${color} 100%)`,
+      `linear-gradient(transparent 0%, transparent 70%, ${color} 30%, ${color} 100%)`,
       {
-        target: '> div',
+        target: '>div',
       },
     );
   });
