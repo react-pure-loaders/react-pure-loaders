@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`utilities utilities to match snapshot 1`] = `
+exports[`utilities > utilities to match snapshot 1`] = `
 {
   "default": [Function],
 }

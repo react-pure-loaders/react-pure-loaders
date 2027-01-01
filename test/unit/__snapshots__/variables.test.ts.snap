@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`variables variables to match snapshot 1`] = `
+exports[`variables > variables to match snapshot 1`] = `
 {
   "BALL_SIZE": "15px",
   "LINE_HEIGHT": "35px",

@@ -8,10 +8,12 @@ Thanks for being willing to contribute!
 ## Project setup
 
 1. Fork and clone the repo
-2. `$ npm setup` to install global dependencies
-2. `$ npm install` to install dependencies
-3. `$ npm run verify` to validate you've got it working
-4. Create a branch for your PR
+2. `$ mise install` to install the pinned Node.js and pnpm versions ([mise][mise])
+3. `$ pnpm install` to install dependencies
+4. `$ pnpm check && pnpm typecheck && pnpm test && pnpm build` to validate you've got it working
+5. Create a branch for your PR
+
+CI runs the same checks on every pull request. `pnpm check:fix` fixes most lint and formatting errors.
 
 ## Add yourself as a contributor
 
@@ -40,17 +42,6 @@ Once you are ready to commit the changes, please use the below commands
 
 ... and follow the instruction of the interactive prompt.
 
-### opt into git hooks
-
-There are git hooks set up with this project that are automatically installed when you install dependencies. They're
-really handy, but are turned off by default (so as to not hinder new contributors). You can opt into these by creating
-a file called `.opt-in` at the root of the project and putting this inside:
-
-```
-commit-msg
-pre-commit
-```
-
 ## Help needed
 
 Please checkout the [ROADMAP.md][roadmap] and raise an issue to discuss
@@ -58,6 +49,7 @@ any of the items in the want to do or might do list.
 
 Also, please watch the repo and respond to questions/bug reports/feature requests! Thanks!
 
+[mise]: https://mise.jdx.dev
 [egghead]: https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github
 [semantic-release]: https://npmjs.com/package/semantic-release
 [convention]: https://github.com/conventional-changelog/conventional-changelog-angular/blob/ed32559941719a130bb0327f886d6a32a8cbc2ba/convention.md
