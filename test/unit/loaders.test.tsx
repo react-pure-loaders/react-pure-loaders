@@ -1,7 +1,10 @@
 import { matchers } from '@emotion/jest';
-import { cleanup, render } from '@testing-library/react';
+import { css, jsx } from '@emotion/react';
+import { cleanup, fireEvent, render } from '@testing-library/react';
 import Chance from 'chance';
 import type React from 'react';
+import { createRef } from 'react';
+import '@testing-library/jest-dom';
 
 import * as loaders from '../../src';
 import { PRIMARY_COLOR } from '../../src/variables';
@@ -44,6 +47,10 @@ describe.each(Object.entries(loaders))('<%s>', (name, Loader) => {
     expect(renderRoot({ loading: true })).toMatchSnapshot();
   });
 
+  test('has its own name in React DevTools', () => {
+    expect(Loader.displayName).toBe(name);
+  });
+
   describe('color', () => {
     test('defaults to the text color', () => {
       const root = renderRoot({ loading: true });
@@ -56,6 +63,7 @@ describe.each(Object.entries(loaders))('<%s>', (name, Loader) => {
       const root = renderRoot({ color, loading: true });
 
       for (const rule of colorRules(color)) expect(root).toHaveStyleRule(...rule);
+      expect(root).not.toHaveAttribute('color');
     });
   });
 
@@ -90,5 +98,83 @@ describe.each(Object.entries(loaders))('<%s>', (name, Loader) => {
     expect(rules).not.toHaveLength(0);
     expect(container.innerHTML).toBe(markup);
     expect(cssRules()).toEqual(rules);
+  });
+
+  describe('div props', () => {
+    test('adds className to its own class', () => {
+      const [ownClass] = renderRoot().classList;
+      cleanup();
+      const root = renderRoot({ className: 'mine another' });
+
+      expect([...root.classList].sort()).toEqual([ownClass, 'another', 'mine'].sort());
+      for (const rule of colorRules(PRIMARY_COLOR)) expect(root).toHaveStyleRule(...rule);
+    });
+
+    test("lets the caller's Emotion styles win over its own", () => {
+      const styles = css({ position: 'sticky', width: '123px' });
+      const { container } = render(jsx(Loader, { css: styles }));
+
+      expect(container.firstChild).toHaveStyleRule('position', 'sticky');
+      expect(container.firstChild).toHaveStyleRule('width', '123px');
+      for (const rule of colorRules(PRIMARY_COLOR)) {
+        expect(container.firstChild).toHaveStyleRule(...rule);
+      }
+    });
+
+    test('passes style, id, data, aria and event props to the root', () => {
+      const onClick = vi.fn();
+      const root = renderRoot({
+        'aria-describedby': 'help',
+        'data-testid': 'loader',
+        id: 'my-loader',
+        onClick,
+        style: { marginTop: '12px' },
+        title: 'Please wait',
+      } as React.ComponentProps<typeof Loader>);
+
+      expect(root).toHaveAttribute('aria-describedby', 'help');
+      expect(root).toHaveAttribute('data-testid', 'loader');
+      expect(root).toHaveAttribute('id', 'my-loader');
+      expect(root).toHaveAttribute('title', 'Please wait');
+      expect(root).toHaveStyle({ marginTop: '12px' });
+
+      fireEvent.click(root);
+      expect(onClick).toHaveBeenCalledTimes(1);
+    });
+
+    test('keeps its shapes when given children', () => {
+      const props = { children: 'text' } as React.ComponentProps<typeof Loader>;
+      const root = renderRoot(props);
+
+      expect(root.children).toHaveLength(shapes);
+      expect(root).toHaveTextContent('');
+    });
+  });
+
+  describe('ref', () => {
+    test('an object ref follows the root as loading changes', () => {
+      const ref = createRef<HTMLDivElement>();
+      const { container, rerender } = render(<Loader ref={ref} />);
+
+      expect(ref.current).toBeInstanceOf(HTMLDivElement);
+      expect(ref.current).toBe(container.firstChild);
+
+      rerender(<Loader ref={ref} loading={false} />);
+      expect(ref.current).toBeNull();
+
+      rerender(<Loader ref={ref} loading={true} />);
+      expect(ref.current).toBe(container.firstChild);
+    });
+
+    test('a callback ref gets the root, then null', () => {
+      const ref = vi.fn<(element: HTMLDivElement | null) => void>();
+      const { container, unmount } = render(<Loader ref={ref} />);
+
+      expect(ref.mock.calls).toEqual([[container.firstChild]]);
+
+      unmount();
+      expect(ref).toHaveBeenCalledTimes(2);
+      expect(ref.mock.lastCall?.[0]).toBeNull();
+    });
   });
 });

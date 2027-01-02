@@ -1,17 +1,6 @@
-/** @jsx jsx */
-import { jsx } from '@emotion/react';
-import type { BaseProps } from '../types';
+import createLoader from '../createLoader';
 import style from './style';
 
-export default function BallClipRotatePulse({ color, loading = true }: BaseProps) {
-  if (loading) {
-    return (
-      <div css={style(color)}>
-        <div />
-        <div />
-      </div>
-    );
-  }
+const BallClipRotatePulse = /* @__PURE__ */ createLoader('BallClipRotatePulse', 2, style);
 
-  return null;
-}
+export default BallClipRotatePulse;

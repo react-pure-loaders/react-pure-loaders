@@ -1,18 +1,6 @@
-/** @jsx jsx */
-import { jsx } from '@emotion/react';
-import type { BaseProps } from '../types';
+import createLoader from '../createLoader';
 import style from './style';
 
-export default function BallScaleRippleMultiple({ color, loading = true }: BaseProps) {
-  if (loading) {
-    return (
-      <div css={style(color)}>
-        <div />
-        <div />
-        <div />
-      </div>
-    );
-  }
+const BallScaleRippleMultiple = /* @__PURE__ */ createLoader('BallScaleRippleMultiple', 3, style);
 
-  return null;
-}
+export default BallScaleRippleMultiple;

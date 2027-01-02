@@ -1,17 +1,6 @@
-/** @jsx jsx */
-import { jsx } from '@emotion/react';
-import type { BaseProps } from '../types';
+import createLoader from '../createLoader';
 import style from './style';
 
-export default function BallTrianglePath({ color, loading = true }: BaseProps) {
-  if (loading) {
-    return (
-      <div css={style(color)}>
-        <div />
-        <div />
-        <div />
-      </div>
-    );
-  }
-  return null;
-}
+const BallTrianglePath = /* @__PURE__ */ createLoader('BallTrianglePath', 3, style);
+
+export default BallTrianglePath;

@@ -1,20 +1,6 @@
-/** @jsx jsx */
-import { jsx } from '@emotion/react';
-import type { BaseProps } from '../types';
+import createLoader from '../createLoader';
 import style from './style';
 
-// eslint-disable-next-line @typescript-eslint/explicit-function-return-type
-export default function LineScaleRandom({ color, loading = true }: BaseProps) {
-  if (loading) {
-    return (
-      <div css={style(color)}>
-        <div />
-        <div />
-        <div />
-        <div />
-      </div>
-    );
-  }
+const LineScaleRandom = /* @__PURE__ */ createLoader('LineScaleRandom', 4, style);
 
-  return null;
-}
+export default LineScaleRandom;
