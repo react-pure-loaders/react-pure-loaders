@@ -1,13 +1,19 @@
-# To get started with Dependabot version updates, you'll need to specify which
-# package ecosystems to update and where the package manifests are located.
-# Please see the documentation for all configuration options:
-# https://docs.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
+# https://docs.github.com/en/code-security/dependabot/working-with-dependabot/dependabot-options-reference
 
 version: 2
-updates:
-  - package-ecosystem: npm # See documentation for possible values
-    directory: "/"
+
+# Puts npm and GitHub Actions updates in one pull request a month.
+multi-ecosystem-groups:
+  monthly:
     schedule:
-      interval: weekly
-      time: "11:00"
-    open-pull-requests-limit: 10
+      interval: monthly
+
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    patterns: ["*"]
+    multi-ecosystem-group: monthly
+  - package-ecosystem: github-actions
+    directory: "/"
+    patterns: ["*"]
+    multi-ecosystem-group: monthly
