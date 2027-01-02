@@ -19,6 +19,12 @@ exports[`<BallBeat> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0>div {
   border-radius: 100%;
   height: 15px;
@@ -35,6 +41,19 @@ exports[`<BallBeat> > matches its snapshot 1`] = `
 .emotion-0>div:nth-of-type(2n-1) {
   -webkit-animation-delay: -0.35s!important;
   animation-delay: -0.35s!important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -78,6 +97,12 @@ exports[`<BallClipRotate> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   border-radius: 100%;
   height: 26px;
@@ -92,6 +117,19 @@ exports[`<BallClipRotate> > matches its snapshot 1`] = `
   border: 2px solid currentColor;
   border-bottom-color: transparent;
   display: inline-block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -129,6 +167,12 @@ exports[`<BallClipRotateMultiple> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   position: relative;
 }
@@ -160,6 +204,19 @@ exports[`<BallClipRotateMultiple> > matches its snapshot 1`] = `
   left: -10px;
   top: -10px;
   width: 15px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -216,6 +273,12 @@ exports[`<BallClipRotatePulse> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-2 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   position: relative;
   -webkit-transform: translateY(-15px);
@@ -262,6 +325,19 @@ exports[`<BallClipRotatePulse> > matches its snapshot 1`] = `
   width: 30px;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-2 2s ease-in-out infinite;
+    animation: animation-2 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
+}
+
 <div
   aria-label="Loading"
   class="emotion-0"
@@ -284,6 +360,12 @@ exports[`<BallGridBeat> > matches its snapshot 1`] = `
 
   50% {
     opacity: 0.7;
+  }
+}
+
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
   }
 }
 
@@ -370,6 +452,19 @@ exports[`<BallGridBeat> > matches its snapshot 1`] = `
   animation-iteration-count: infinite;
   -webkit-animation-delay: 0s;
   animation-delay: 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -433,6 +528,12 @@ exports[`<BallGridPulse> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   width: 57px;
 }
@@ -516,6 +617,19 @@ exports[`<BallGridPulse> > matches its snapshot 1`] = `
   animation-delay: 0.11s;
   -webkit-animation-duration: 0.76s;
   animation-duration: 0.76s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -632,6 +746,12 @@ exports[`<BallPulse> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0>div:nth-of-type(1) {
   -webkit-animation: animation-0 0.75s -0.24s infinite cubic-bezier(.2,.68,.18,1.08);
   animation: animation-0 0.75s -0.24s infinite cubic-bezier(.2,.68,.18,1.08);
@@ -656,6 +776,19 @@ exports[`<BallPulse> > matches its snapshot 1`] = `
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
   display: inline-block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -764,6 +897,12 @@ exports[`<BallPulseRise> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0>div {
   border-radius: 100%;
   height: 15px;
@@ -791,6 +930,19 @@ exports[`<BallPulseRise> > matches its snapshot 1`] = `
 .emotion-0>div:nth-of-type(2n-1) {
   -webkit-animation-name: animation-0;
   animation-name: animation-0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -847,6 +999,12 @@ exports[`<BallPulseRound> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0>div {
   border-radius: 100%;
   height: 10px;
@@ -857,6 +1015,19 @@ exports[`<BallPulseRound> > matches its snapshot 1`] = `
   animation-fill-mode: both;
   -webkit-animation: animation-0 1.2s infinite ease-in-out;
   animation: animation-0 1.2s infinite ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -940,6 +1111,12 @@ exports[`<BallPulseSync> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0>div:nth-of-type(1) {
   -webkit-animation: animation-0 0.6s -0.14s infinite ease-in-out;
   animation: animation-0 0.6s -0.14s infinite ease-in-out;
@@ -964,6 +1141,19 @@ exports[`<BallPulseSync> > matches its snapshot 1`] = `
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
   display: inline-block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -1004,6 +1194,12 @@ exports[`<BallRotate> > matches its snapshot 1`] = `
     -moz-transform: rotate(180deg) scale(.6);
     -ms-transform: rotate(180deg) scale(.6);
     transform: rotate(180deg) scale(.6);
+  }
+}
+
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
   }
 }
 
@@ -1049,6 +1245,19 @@ exports[`<BallRotate> > matches its snapshot 1`] = `
   top: 0px;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
+}
+
 <div
   aria-label="Loading"
   class="emotion-0"
@@ -1078,6 +1287,12 @@ exports[`<BallScale> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0>div {
   border-radius: 100%;
   height: 60px;
@@ -1089,6 +1304,19 @@ exports[`<BallScale> > matches its snapshot 1`] = `
   -webkit-animation: animation-0 1s 0s ease-in-out infinite;
   animation: animation-0 1s 0s ease-in-out infinite;
   display: inline-block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -1125,6 +1353,12 @@ exports[`<BallScaleMultiple> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   position: relative;
   -webkit-transform: translateY(-30px);
@@ -1157,6 +1391,19 @@ exports[`<BallScaleMultiple> > matches its snapshot 1`] = `
   opacity: 0;
   position: absolute;
   top: 0px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -1285,6 +1532,12 @@ exports[`<BallScaleRandom> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   height: 60px;
   position: relative;
@@ -1356,6 +1609,19 @@ exports[`<BallScaleRandom> > matches its snapshot 1`] = `
   position: absolute;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
+}
+
 <div
   aria-label="Loading"
   class="emotion-0"
@@ -1405,6 +1671,12 @@ exports[`<BallScaleRipple> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0>div {
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
@@ -1414,6 +1686,19 @@ exports[`<BallScaleRipple> > matches its snapshot 1`] = `
   border-radius: 100%;
   height: 50px;
   width: 50px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -1447,6 +1732,12 @@ exports[`<BallScaleRippleMultiple> > matches its snapshot 1`] = `
     -moz-transform: scale(1);
     -ms-transform: scale(1);
     transform: scale(1);
+  }
+}
+
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
   }
 }
 
@@ -1490,6 +1781,19 @@ exports[`<BallScaleRippleMultiple> > matches its snapshot 1`] = `
   position: absolute;
   top: -2px;
   width: 50px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -1654,6 +1958,12 @@ exports[`<BallSpinFadeLoader> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   left: -10px;
   position: relative;
@@ -1725,6 +2035,19 @@ exports[`<BallSpinFadeLoader> > matches its snapshot 1`] = `
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
   position: absolute;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -1840,6 +2163,12 @@ exports[`<BallSpinLoader> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   position: relative;
 }
@@ -1908,6 +2237,19 @@ exports[`<BallSpinLoader> > matches its snapshot 1`] = `
   height: 15px;
   position: absolute;
   width: 15px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -2012,6 +2354,12 @@ exports[`<BallTrianglePath> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-3 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   position: relative;
   -webkit-transform: translate(-29.994001199760046px, -37.50937734433609px);
@@ -2084,6 +2432,19 @@ exports[`<BallTrianglePath> > matches its snapshot 1`] = `
   top: 50px;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-3 2s ease-in-out infinite;
+    animation: animation-3 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
+}
+
 <div
   aria-label="Loading"
   class="emotion-0"
@@ -2148,6 +2509,12 @@ exports[`<BallZigZag> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-2 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   position: relative;
   -webkit-transform: translate(-15px, -15px);
@@ -2178,6 +2545,19 @@ exports[`<BallZigZag> > matches its snapshot 1`] = `
 .emotion-0>div:last-child {
   -webkit-animation: animation-1 0.7s 0s infinite linear;
   animation: animation-1 0.7s 0s infinite linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-2 2s ease-in-out infinite;
+    animation: animation-2 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -2283,6 +2663,12 @@ exports[`<BallZigZagDeflect> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-2 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   position: relative;
   -webkit-transform: translate(-15px, -15px);
@@ -2313,6 +2699,19 @@ exports[`<BallZigZagDeflect> > matches its snapshot 1`] = `
 .emotion-0>div:last-child {
   -webkit-animation: animation-1 1.5s 0s infinite linear;
   animation: animation-1 1.5s 0s infinite linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-2 2s ease-in-out infinite;
+    animation: animation-2 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -2360,6 +2759,12 @@ exports[`<CubeTransition> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   position: relative;
   -webkit-transform: translate(-25px, -25px);
@@ -2384,6 +2789,19 @@ exports[`<CubeTransition> > matches its snapshot 1`] = `
 .emotion-0>div:last-child {
   -webkit-animation-delay: -0.8s;
   animation-delay: -0.8s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -2608,6 +3026,12 @@ exports[`<LineScale> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0>div:nth-of-type(1) {
   -webkit-animation: animation-0 1s -0.40s infinite cubic-bezier(.2,.68,.18,1.08);
   animation: animation-0 1s -0.40s infinite cubic-bezier(.2,.68,.18,1.08);
@@ -2662,6 +3086,19 @@ exports[`<LineScale> > matches its snapshot 1`] = `
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
   display: inline-block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -2994,6 +3431,12 @@ exports[`<LineScaleParty> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0>div:nth-of-type(1) {
   -webkit-animation: animation-0 1.3s -0.4s infinite ease-in-out;
   animation: animation-0 1.3s -0.4s infinite ease-in-out;
@@ -3034,6 +3477,19 @@ exports[`<LineScaleParty> > matches its snapshot 1`] = `
   animation-fill-mode: both;
   display: inline-block;
   transform-origin: bottom;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -3086,6 +3542,12 @@ exports[`<LineScalePulseOut> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0>div {
   border-radius: 2px;
   height: 35px;
@@ -3109,6 +3571,19 @@ exports[`<LineScalePulseOut> > matches its snapshot 1`] = `
 .emotion-0>div:nth-of-type(5) {
   -webkit-animation-delay: -0.20s!important;
   animation-delay: -0.20s!important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -3158,6 +3633,12 @@ exports[`<LineScalePulseOutRapid> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0>div {
   border-radius: 2px;
   height: 35px;
@@ -3182,6 +3663,19 @@ exports[`<LineScalePulseOutRapid> > matches its snapshot 1`] = `
 .emotion-0>div:nth-of-type(5) {
   -webkit-animation-delay: 0s!important;
   animation-delay: 0s!important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -3228,6 +3722,12 @@ exports[`<LineScaleRandom> > matches its snapshot 1`] = `
     -moz-transform: scale(0.5);
     -ms-transform: scale(0.5);
     transform: scale(0.5);
+  }
+}
+
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
   }
 }
 
@@ -3309,6 +3809,19 @@ exports[`<LineScaleRandom> > matches its snapshot 1`] = `
   -webkit-animation-name: animation-0;
   animation-name: animation-0;
   display: inline-block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -3412,6 +3925,12 @@ exports[`<LineSpinFadeLoader> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   left: -4px;
   position: relative;
@@ -3507,6 +4026,19 @@ exports[`<LineSpinFadeLoader> > matches its snapshot 1`] = `
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
   position: absolute;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -3640,6 +4172,12 @@ exports[`<Pacman> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-3 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   position: relative;
 }
@@ -3711,6 +4249,19 @@ exports[`<Pacman> > matches its snapshot 1`] = `
   transform: translate(0,-6.25px);
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-3 2s ease-in-out infinite;
+    animation: animation-3 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
+}
+
 <div
   aria-label="Loading"
   class="emotion-0"
@@ -3758,6 +4309,12 @@ exports[`<SemiCircleSpin> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0 {
   height: 35px;
   overflow: hidden;
@@ -3776,6 +4333,19 @@ exports[`<SemiCircleSpin> > matches its snapshot 1`] = `
   height: 100%;
   position: absolute;
   width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -3820,6 +4390,12 @@ exports[`<SquareSpin> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0>div {
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
@@ -3828,6 +4404,19 @@ exports[`<SquareSpin> > matches its snapshot 1`] = `
   background: currentColor;
   height: 50px;
   width: 50px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div
@@ -3872,6 +4461,12 @@ exports[`<TriangleSkewSpin> > matches its snapshot 1`] = `
   }
 }
 
+@keyframes animation-1 {
+  50% {
+    opacity: 0.4;
+  }
+}
+
 .emotion-0>div {
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
@@ -3882,6 +4477,19 @@ exports[`<TriangleSkewSpin> > matches its snapshot 1`] = `
   border-right: 20px solid transparent;
   height: 0;
   width: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emotion-0 {
+    -webkit-animation: animation-1 2s ease-in-out infinite;
+    animation: animation-1 2s ease-in-out infinite;
+  }
+
+  .emotion-0>div {
+    -webkit-animation: none!important;
+    animation: none!important;
+    opacity: 1!important;
+  }
 }
 
 <div

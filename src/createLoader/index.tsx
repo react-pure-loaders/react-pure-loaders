@@ -2,6 +2,7 @@
 import { type CSSObject, jsx } from '@emotion/react';
 import { forwardRef } from 'react';
 import type { LoaderComponent, LoaderProps } from '../types';
+import reducedMotion from './style';
 
 /** Adds `role="status"` and a label, unless the caller sets their own or hides the loader. */
 function accessibleProps({
@@ -37,7 +38,7 @@ export default function createLoader(
       if (!loading) return null;
 
       return (
-        <div {...props} {...accessibleProps(props)} ref={ref} css={style(color)}>
+        <div {...props} {...accessibleProps(props)} ref={ref} css={[style(color), reducedMotion]}>
           {shapes}
         </div>
       );

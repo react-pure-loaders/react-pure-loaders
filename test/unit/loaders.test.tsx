@@ -13,6 +13,7 @@ import { cases } from './cases';
 expect.extend(matchers);
 
 const chance = new Chance();
+const reducedMotion = { media: '(prefers-reduced-motion: reduce)' };
 
 const cssRules = () =>
   [...document.styleSheets].flatMap((sheet) => [...sheet.cssRules].map((rule) => rule.cssText));
@@ -221,5 +222,18 @@ describe.each(Object.entries(loaders))('<%s>', (name, Loader) => {
     test('has no label with role="presentation"', () => {
       expect(renderRoot({ role: 'presentation' })).not.toHaveAttribute('aria-label');
     });
+  });
+
+  test('holds its shapes still and fades when reduced motion is on', () => {
+    const root = renderRoot();
+    const shape = { ...reducedMotion, target: '>div' };
+
+    expect(root).toHaveStyleRule(
+      'animation',
+      expect.stringMatching(/^animation-\w+ 2s ease-in-out infinite$/),
+      reducedMotion,
+    );
+    expect(root).toHaveStyleRule('animation', 'none!important', shape);
+    expect(root).toHaveStyleRule('opacity', '1!important', shape);
   });
 });
