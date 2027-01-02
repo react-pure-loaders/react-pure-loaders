@@ -1,29 +1,16 @@
 # Security Policy
 
-## Supported Versions
+## Supported versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Version | Supported
+--------|----------
+4.x     | Yes
+3.x and earlier | No
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 3.0.1   | :white_check_mark: |
-| 3.0.0   | :white_check_mark: |
-| 2.0.3   | :x:                |
-| 2.0.2   | :x:                |
-| 2.0.1   | :x:                |
-| 2.0.0   | :x:                |
-| 1.2.0   | :x:                |
-| 1.1.3   | :x:                |
-| 1.1.2   | :x:                |
-| 1.1.1   | :x:                |
-| 1.1.0   | :x:                |
-| 1.0.0   | :x:                |
+## Report a vulnerability
 
-## Reporting a Vulnerability
+Please do not open a public issue. [Report it privately on GitHub][report] instead, and include the affected version and the steps to reproduce it.
 
-Use this section to tell people how to report a vulnerability.
+If the report is confirmed, the fix goes out in a new 4.x release, followed by a public advisory.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+[report]: https://github.com/react-pure-loaders/react-pure-loaders/security/advisories/new
