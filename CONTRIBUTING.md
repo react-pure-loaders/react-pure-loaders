@@ -21,7 +21,7 @@ This project follows the [all contributors][all-contributors] specification. To 
 contributors on the README.md, please use the automated script as part of your PR:
 
 ```console
-npm run contributors:add
+pnpm contributors:add
 ```
 
 Follow the prompt. If you've already added yourself to the list and are making a new type of contribution, you can run
@@ -37,8 +37,8 @@ You can use `commitizen` to help you to follow [the convention][convention]
 
 Once you are ready to commit the changes, please use the below commands
 
-1. `git add <files to be comitted>`
-2. `$ npm run commit` or `git cz`
+1. `git add <files to be committed>`
+2. `$ pnpm commit`
 
 ... and follow the instruction of the interactive prompt.
 
@@ -50,8 +50,8 @@ any of the items in the want to do or might do list.
 Also, please watch the repo and respond to questions/bug reports/feature requests! Thanks!
 
 [mise]: https://mise.jdx.dev
-[egghead]: https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github
-[semantic-release]: https://npmjs.com/package/semantic-release
+[egghead]: https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github
+[semantic-release]: https://github.com/semantic-release/semantic-release
 [convention]: https://github.com/conventional-changelog/conventional-changelog-angular/blob/ed32559941719a130bb0327f886d6a32a8cbc2ba/convention.md
-[all-contributors]: https://github.com/kentcdodds/all-contributors
+[all-contributors]: https://allcontributors.org
 [roadmap]: ./other/ROADMAP.md
