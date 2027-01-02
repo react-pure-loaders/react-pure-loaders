@@ -1,20 +1,6 @@
-/** @jsx jsx */
-import { jsx } from '@emotion/react';
-import type { BaseProps } from '../types';
+import createLoader from '../createLoader';
 import style from './style';
 
-export default function LineScale({ color, loading = true }: BaseProps) {
-  if (loading) {
-    return (
-      <div css={style(color)}>
-        <div />
-        <div />
-        <div />
-        <div />
-        <div />
-      </div>
-    );
-  }
+const LineScale = /* @__PURE__ */ createLoader('LineScale', 5, style);
 
-  return null;
-}
+export default LineScale;

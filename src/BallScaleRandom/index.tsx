@@ -1,21 +1,6 @@
-/** @jsx jsx */
-import { jsx } from '@emotion/react';
-import type { BaseProps } from '../types';
+import createLoader from '../createLoader';
 import style from './style';
 
-export default function BallScaleRandom({ color, loading = true }: BaseProps) {
-  if (loading) {
-    return (
-      <div css={style(color)}>
-        <div />
-        <div />
-        <div />
-        <div />
-        <div />
-        <div />
-      </div>
-    );
-  }
+const BallScaleRandom = /* @__PURE__ */ createLoader('BallScaleRandom', 6, style);
 
-  return null;
-}
+export default BallScaleRandom;

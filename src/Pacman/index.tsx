@@ -1,20 +1,6 @@
-/** @jsx jsx */
-import { jsx } from '@emotion/react';
-import type { BaseProps } from '../types';
+import createLoader from '../createLoader';
 import style from './style';
 
-export default function Pacman({ color, loading = true }: BaseProps) {
-  if (loading) {
-    return (
-      <div css={style(color)}>
-        <div />
-        <div />
-        <div />
-        <div />
-        <div />
-      </div>
-    );
-  }
+const Pacman = /* @__PURE__ */ createLoader('Pacman', 5, style);
 
-  return null;
-}
+export default Pacman;

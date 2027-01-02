@@ -1,17 +1,6 @@
-/** @jsx jsx */
-import { jsx } from '@emotion/react';
-import type { BaseProps } from '../types';
+import createLoader from '../createLoader';
 import style from './style';
 
-export default function BallZigZag({ color, loading = true }: BaseProps) {
-  if (loading) {
-    return (
-      <div css={style(color)}>
-        <div />
-        <div />
-      </div>
-    );
-  }
+const BallZigZag = /* @__PURE__ */ createLoader('BallZigZag', 2, style);
 
-  return null;
-}
+export default BallZigZag;

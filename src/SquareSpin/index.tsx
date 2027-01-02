@@ -1,16 +1,6 @@
-/** @jsx jsx */
-import { jsx } from '@emotion/react';
-import type { BaseProps } from '../types';
+import createLoader from '../createLoader';
 import style from './style';
 
-export default function SquareSpin({ color, loading = true }: BaseProps) {
-  if (loading) {
-    return (
-      <div css={style(color)}>
-        <div />
-      </div>
-    );
-  }
+const SquareSpin = /* @__PURE__ */ createLoader('SquareSpin', 1, style);
 
-  return null;
-}
+export default SquareSpin;

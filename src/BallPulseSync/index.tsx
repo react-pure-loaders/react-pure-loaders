@@ -1,18 +1,6 @@
-/** @jsx jsx */
-import { jsx } from '@emotion/react';
-import type { BaseProps } from '../types';
+import createLoader from '../createLoader';
 import style from './style';
 
-export default function BallPulseSync({ color, loading = true }: BaseProps) {
-  if (loading) {
-    return (
-      <div css={style(color)}>
-        <div />
-        <div />
-        <div />
-      </div>
-    );
-  }
+const BallPulseSync = /* @__PURE__ */ createLoader('BallPulseSync', 3, style);
 
-  return null;
-}
+export default BallPulseSync;
