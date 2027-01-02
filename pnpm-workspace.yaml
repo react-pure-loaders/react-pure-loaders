@@ -1,3 +1,0 @@
-# Build scripts stay off unless listed here. @swc/core ships prebuilt binaries and doesn't need its own.
-allowBuilds:
-  '@swc/core': false
