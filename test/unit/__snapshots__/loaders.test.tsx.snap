@@ -38,11 +38,19 @@ exports[`<BallBeat> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -87,9 +95,13 @@ exports[`<BallClipRotate> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -151,10 +163,16 @@ exports[`<BallClipRotateMultiple> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -245,10 +263,16 @@ exports[`<BallClipRotatePulse> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -349,17 +373,37 @@ exports[`<BallGridBeat> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -475,17 +519,37 @@ exports[`<BallGridPulse> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -595,11 +659,19 @@ exports[`<BallPulse> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -722,13 +794,25 @@ exports[`<BallPulseRise> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -776,9 +860,13 @@ exports[`<BallPulseRound> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -879,11 +967,19 @@ exports[`<BallPulseSync> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -954,9 +1050,13 @@ exports[`<BallRotate> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -992,9 +1092,13 @@ exports[`<BallScale> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -1056,11 +1160,19 @@ exports[`<BallScaleMultiple> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -1245,14 +1357,28 @@ exports[`<BallScaleRandom> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -1291,9 +1417,13 @@ exports[`<BallScaleRipple> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -1363,11 +1493,19 @@ exports[`<BallScaleRippleMultiple> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -1590,16 +1728,34 @@ exports[`<BallSpinFadeLoader> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -1755,16 +1911,34 @@ exports[`<BallSpinLoader> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -1911,11 +2085,19 @@ exports[`<BallTrianglePath> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -1999,10 +2181,16 @@ exports[`<BallZigZag> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -2128,10 +2316,16 @@ exports[`<BallZigZagDeflect> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -2193,10 +2387,16 @@ exports[`<CubeTransition> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -2465,13 +2665,25 @@ exports[`<LineScale> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -2825,14 +3037,28 @@ exports[`<LineScaleParty> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -2886,13 +3112,25 @@ exports[`<LineScalePulseOut> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -2947,13 +3185,25 @@ exports[`<LineScalePulseOutRapid> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -3062,12 +3312,22 @@ exports[`<LineScaleRandom> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -3250,16 +3510,34 @@ exports[`<LineSpinFadeLoader> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -3434,13 +3712,25 @@ exports[`<Pacman> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
-  <div />
-  <div />
-  <div />
-  <div />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -3489,9 +3779,13 @@ exports[`<SemiCircleSpin> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -3537,9 +3831,13 @@ exports[`<SquareSpin> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;
 
@@ -3587,8 +3885,12 @@ exports[`<TriangleSkewSpin> > matches its snapshot 1`] = `
 }
 
 <div
+  aria-label="Loading"
   class="emotion-0"
+  role="status"
 >
-  <div />
+  <div
+    aria-hidden="true"
+  />
 </div>
 `;

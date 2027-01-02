@@ -1,6 +1,6 @@
 import { matchers } from '@emotion/jest';
 import { css, jsx } from '@emotion/react';
-import { cleanup, fireEvent, render } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import Chance from 'chance';
 import type React from 'react';
 import { createRef } from 'react';
@@ -175,6 +175,51 @@ describe.each(Object.entries(loaders))('<%s>', (name, Loader) => {
       unmount();
       expect(ref).toHaveBeenCalledTimes(2);
       expect(ref.mock.lastCall?.[0]).toBeNull();
+    });
+  });
+
+  describe('accessibility', () => {
+    test('is a status named "Loading"', () => {
+      const root = renderRoot();
+
+      expect(screen.getByRole('status', { name: 'Loading' })).toBe(root);
+    });
+
+    test('hides its shapes from screen readers', () => {
+      for (const child of renderRoot().children)
+        expect(child).toHaveAttribute('aria-hidden', 'true');
+    });
+
+    test('takes another label', () => {
+      const root = renderRoot({ 'aria-label': 'Chargement' });
+
+      expect(screen.getByRole('status', { name: 'Chargement' })).toBe(root);
+    });
+
+    test('takes its label from another element', () => {
+      render(<h2 id="title">Loading orders</h2>);
+      const root = renderRoot({ 'aria-labelledby': 'title' });
+
+      expect(screen.getByRole('status', { name: 'Loading orders' })).toBe(root);
+      expect(root).not.toHaveAttribute('aria-label');
+    });
+
+    test('takes another role', () => {
+      const root = renderRoot({ role: 'progressbar' });
+
+      expect(screen.getByRole('progressbar', { name: 'Loading' })).toBe(root);
+    });
+
+    test.each([true, 'true'] as const)('has no role or label with aria-hidden={%j}', (hidden) => {
+      const root = renderRoot({ 'aria-hidden': hidden });
+
+      expect(root).toHaveAttribute('aria-hidden', 'true');
+      expect(root).not.toHaveAttribute('role');
+      expect(root).not.toHaveAttribute('aria-label');
+    });
+
+    test('has no label with role="presentation"', () => {
+      expect(renderRoot({ role: 'presentation' })).not.toHaveAttribute('aria-label');
     });
   });
 });
