@@ -1,7 +1,7 @@
 {
   "name": "react-pure-loaders",
   "version": "0.0.0-development",
-  "description": "React PureComponent loading animations ",
+  "description": "React loading animations",
   "main": "build/index.js",
   "umd:main": "build/umd/react-pure-loaders.production.min.js",
   "module": "build/es/index.js",
