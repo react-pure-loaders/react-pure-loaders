@@ -40,9 +40,9 @@ describe('<BallScaleRandom>', () => {
     expect(container.firstChild).toBeNull();
   });
 
-  test('BallScaleRandom should have three children', () => {
+  test('BallScaleRandom should have six children', () => {
     const { container } = render(<BallScaleRandom loading={true} />);
 
-    expect(container.querySelectorAll('div')).toHaveLength(4);
+    expect(container.querySelectorAll('div')).toHaveLength(7);
   });
 });

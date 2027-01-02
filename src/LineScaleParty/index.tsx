@@ -10,6 +10,9 @@ export default function LineScaleParty({ color, loading = true }: BaseProps) {
         <div />
         <div />
         <div />
+        <div />
+        <div />
+        <div />
       </div>
     );
   }
