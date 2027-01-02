@@ -1,28 +1,58 @@
 import { keyframes } from '@emotion/react';
-import { balls, globalAnimation } from '../mixins';
-import { PRIMARY_COLOR } from '../variables';
+import { globalAnimation, lines } from '../mixins';
+import type { Grid } from '../types';
 
-const ballBeat = keyframes({
-  '100%': {
-    opacity: 1,
-    transform: 'scale(1)',
+// Uneven peaks, like the bars of a music equalizer.
+const lineScaleParty = keyframes({
+  '0%': {
+    transform: 'scaley(0.2)',
   },
-  '50%': {
-    opacity: 0.2,
-    transform: 'scale(0.75)',
+  '20%': {
+    transform: 'scaley(0.9)',
+  },
+  '35%': {
+    transform: 'scaley(0.45)',
+  },
+  '55%': {
+    transform: 'scaley(1)',
+  },
+  '75%': {
+    transform: 'scaley(0.3)',
+  },
+  '90%': {
+    transform: 'scaley(0.65)',
+  },
+  '100%': {
+    transform: 'scaley(0.2)',
   },
 });
 
-export default (color?: string) => ({
-  ' > div': {
-    ...balls(color),
-    ...globalAnimation(),
-    '&:nth-of-type(2n-1)': {
-      animationDelay: '-0.35s',
-    },
+// No two lines share a speed, so they stay out of step.
+const TIMINGS = [
+  { delay: -0.4, duration: 1.3 },
+  { delay: -1.1, duration: 1.7 },
+  { delay: -0.2, duration: 1.1 },
+  { delay: -0.9, duration: 1.9 },
+  { delay: -0.6, duration: 1.4 },
+  { delay: -1.5, duration: 1.6 },
+];
 
-    animation: `${ballBeat} 0.7s 0s infinite linear`,
-    backgroundColor: color || PRIMARY_COLOR,
+function lineScale() {
+  const grid: Grid = {};
+  TIMINGS.forEach(({ delay, duration }, index) => {
+    grid[`> div:nth-of-type(${index + 1})`] = {
+      animation: `${lineScaleParty} ${duration}s ${delay}s infinite ease-in-out`,
+    };
+  });
+  return grid;
+}
+
+export default (color?: string) => ({
+  ...lineScale(),
+  ' > div': {
+    ...lines(color),
+    ...globalAnimation(),
     display: 'inline-block',
+    transformOrigin: 'bottom',
   },
 });

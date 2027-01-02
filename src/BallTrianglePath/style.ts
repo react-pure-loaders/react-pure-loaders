@@ -47,7 +47,7 @@ function ballTrianglePath() {
   const grid: Grid = {};
   for (; i < 4; i += 1) {
     grid[`> div:nth-of-type(${i})`] = {
-      animationDelay: '0',
+      animationDelay: '0s',
       animationDuration: '2s',
       animationIterationCount: 'infinite',
       animationName: animations[i - 1],

@@ -35,7 +35,7 @@ function ballScaleRipple() {
 export default (color?: string) => ({
   ...ballScaleRipple(),
   position: 'relative' as 'relative',
-  transform: `translateY(-${parseInt(size, 10) / 2})`,
+  transform: `translateY(-${parseInt(size, 10) / 2}px)`,
   ' > div': {
     ...globalAnimation(),
     animation: `${ballScaleRippleMultiple} 1.25s 0s infinite cubic-bezier(.21,.53,.56,.8)`,

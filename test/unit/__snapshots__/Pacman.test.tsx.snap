@@ -124,11 +124,11 @@ exports[`<Pacman> > Pacman should match snapshot 1`] = `
 }
 
 .emotion-0>div:first-of-type {
-  border-bottom: 25px solid #ffffff;
-  border-left: 25px solid #ffffff;
+  border-bottom: 25px solid currentColor;
+  border-left: 25px solid currentColor;
   border-radius: 25px;
   border-right: 25px solid transparent;
-  border-top: 25px solid #ffffff;
+  border-top: 25px solid currentColor;
   height: 0px;
   width: 0px;
   -webkit-animation: animation-1 0.5s 0s infinite;
@@ -138,11 +138,11 @@ exports[`<Pacman> > Pacman should match snapshot 1`] = `
 }
 
 .emotion-0>div:nth-of-type(2) {
-  border-bottom: 25px solid #ffffff;
-  border-left: 25px solid #ffffff;
+  border-bottom: 25px solid currentColor;
+  border-left: 25px solid currentColor;
   border-radius: 25px;
   border-right: 25px solid transparent;
-  border-top: 25px solid #ffffff;
+  border-top: 25px solid currentColor;
   height: 0px;
   width: 0px;
   -webkit-animation: animation-2 0.5s 0s infinite;
@@ -160,7 +160,7 @@ exports[`<Pacman> > Pacman should match snapshot 1`] = `
   height: 10px;
   margin: 2px;
   width: 10px;
-  background-color: #ffffff;
+  background-color: currentColor;
   left: 70px;
   position: absolute;
   top: 25px;

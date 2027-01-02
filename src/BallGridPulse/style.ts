@@ -21,7 +21,7 @@ export default (color?: string) => ({
   ' > div': {
     ...balls(color),
     ...globalAnimation(),
-    animationDelay: '0',
+    animationDelay: '0s',
     animationIterationCount: 'infinite',
     animationName: ballGridPulse,
     display: 'inline-block',

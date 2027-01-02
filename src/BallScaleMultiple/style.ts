@@ -35,7 +35,7 @@ export function ballScale() {
 export default (color?: string) => ({
   ...ballScale(),
   position: 'relative' as 'relative',
-  transform: `translateY(-${size} / 2)`,
+  transform: `translateY(-${parseInt(size, 10) / 2}px)`,
   ' > div': {
     ...balls(color),
     ...globalAnimation(),

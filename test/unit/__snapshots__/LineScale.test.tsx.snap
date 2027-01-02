@@ -258,7 +258,7 @@ exports[`<LineScale> > LineScale should match snapshot 1`] = `
   height: 35px;
   margin: 2px;
   width: 4px;
-  background-color: #ffffff;
+  background-color: currentColor;
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
   display: inline-block;

@@ -22,7 +22,7 @@ function ballSpinLoader() {
 
     if (i === 1) {
       grid[`> div:nth-of-type(${i})`] = {
-        animation: `${ballSpin} 2s ${i * 0.9} infinite linear`,
+        animation: `${ballSpin} 2s ${i * 0.9}s infinite linear`,
         left: 0,
         top: radius,
       };

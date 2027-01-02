@@ -23,7 +23,7 @@ exports[`<BallScale> > BallScale should match snapshot 1`] = `
   height: 60px;
   margin: 2px;
   width: 60px;
-  background-color: #ffffff;
+  background-color: currentColor;
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
   -webkit-animation: animation-0 1s 0s ease-in-out infinite;

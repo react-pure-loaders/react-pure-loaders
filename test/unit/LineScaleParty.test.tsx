@@ -40,9 +40,9 @@ describe('<LineScaleParty>', () => {
     expect(container.firstChild).toBeNull();
   });
 
-  test('LineScaleParty should have three children', () => {
+  test('LineScaleParty should have six children', () => {
     const { container } = render(<LineScaleParty loading={true} />);
 
-    expect(container.querySelectorAll('div')).toHaveLength(4);
+    expect(container.querySelectorAll('div')).toHaveLength(7);
   });
 });

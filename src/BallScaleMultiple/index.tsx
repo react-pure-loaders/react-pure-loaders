@@ -3,7 +3,7 @@ import { jsx } from '@emotion/react';
 import type { BaseProps } from '../types';
 import style from './style';
 
-export default function BallScaleMultiple({ color, loading }: BaseProps) {
+export default function BallScaleMultiple({ color, loading = true }: BaseProps) {
   if (loading) {
     return (
       <div css={style(color)}>
