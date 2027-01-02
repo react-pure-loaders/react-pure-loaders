@@ -25,10 +25,10 @@ exports[`<BallScaleRippleMultiple> > BallScaleRippleMultiple should match snapsh
 
 .emotion-0 {
   position: relative;
-  -webkit-transform: translateY(-25);
-  -moz-transform: translateY(-25);
-  -ms-transform: translateY(-25);
-  transform: translateY(-25);
+  -webkit-transform: translateY(-25px);
+  -moz-transform: translateY(-25px);
+  -ms-transform: translateY(-25px);
+  transform: translateY(-25px);
 }
 
 .emotion-0>div:nth-of-type(0) {

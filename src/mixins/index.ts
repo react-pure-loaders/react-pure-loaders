@@ -23,17 +23,27 @@ export const lines = (color?: string) => ({
   ...globalBg(color),
 });
 
-export function ballGrid() {
-  let i = 1;
-  const grid: Grid = {};
-  for (; i < 10; i += 1) {
-    const delay = parseInt((Math.random() * 100).toString(), 10) / 100 - 0.2;
-    const duration = parseInt((Math.random() * 100).toString(), 10) / 100 + 0.6;
+// Irregular but fixed. Random values here would add new CSS rules on every render and make the
+// server's markup differ from the client's.
+const GRID_TIMINGS = [
+  { delay: 0.22, duration: 1.28 },
+  { delay: -0.06, duration: 0.87 },
+  { delay: 0.57, duration: 1.45 },
+  { delay: 0.03, duration: 1.12 },
+  { delay: 0.71, duration: 0.69 },
+  { delay: -0.17, duration: 1.53 },
+  { delay: 0.38, duration: 0.94 },
+  { delay: 0.64, duration: 1.36 },
+  { delay: 0.11, duration: 0.76 },
+];
 
-    grid[` > div:nth-of-type(${i})`] = {
+export function ballGrid() {
+  const grid: Grid = {};
+  GRID_TIMINGS.forEach(({ delay, duration }, index) => {
+    grid[` > div:nth-of-type(${index + 1})`] = {
       animationDelay: `${delay}s`,
       animationDuration: `${duration}s`,
     };
-  }
+  });
   return grid;
 }

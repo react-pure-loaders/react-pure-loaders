@@ -86,8 +86,8 @@ exports[`<BallSpinLoader> > BallSpinLoader should match snapshot 1`] = `
 }
 
 .emotion-0>div:nth-of-type(1) {
-  -webkit-animation: animation-0 2s 0.9 infinite linear;
-  animation: animation-0 2s 0.9 infinite linear;
+  -webkit-animation: animation-0 2s 0.9s infinite linear;
+  animation: animation-0 2s 0.9s infinite linear;
   left: 0;
   top: 45px;
 }

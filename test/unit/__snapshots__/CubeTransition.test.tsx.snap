@@ -33,10 +33,10 @@ exports[`<CubeTransition> > CubeTransition should match snapshot 1`] = `
 
 .emotion-0 {
   position: relative;
-  -webkit-transform: translate(-25, -25);
-  -moz-transform: translate(-25, -25);
-  -ms-transform: translate(-25, -25);
-  transform: translate(-25, -25);
+  -webkit-transform: translate(-25px, -25px);
+  -moz-transform: translate(-25px, -25px);
+  -ms-transform: translate(-25px, -25px);
+  transform: translate(-25px, -25px);
 }
 
 .emotion-0>div {

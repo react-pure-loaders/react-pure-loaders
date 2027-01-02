@@ -22,7 +22,7 @@ const ballBeat = keyframes({
 
 export default (color?: string) => ({
   position: 'relative' as 'relative',
-  transform: `translate(-${parseInt(amount, 10) / 2}, -${parseInt(amount, 10) / 2})`,
+  transform: `translate(-${parseInt(amount, 10) / 2}px, -${parseInt(amount, 10) / 2}px)`,
   ' > div': {
     ...globalAnimation(),
     animation: `${ballBeat} 1.6s 0s infinite ease-in-out`,
