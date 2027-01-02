@@ -46,3 +46,30 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
       - run: pnpm test:package ${{ matrix.react }}
+
+  release:
+    needs: [verify, react-18, package]
+    if: >-
+      github.event_name == 'push' &&
+      github.ref == 'refs/heads/master' &&
+      github.repository == 'react-pure-loaders/react-pure-loaders'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: release
+      cancel-in-progress: false
+    permissions:
+      contents: write # push the version tag and create the GitHub release
+      issues: write # report failed releases and comment on fixed issues
+      pull-requests: write # comment on released pull requests
+      id-token: write # npm trusted publishing and provenance
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # semantic-release reads every tag and commit
+          persist-credentials: false
+      - uses: jdx/mise-action@bc30249b41c81d3b2b854c6d75811b645312ae9f # v5.9.1
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm semantic-release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
