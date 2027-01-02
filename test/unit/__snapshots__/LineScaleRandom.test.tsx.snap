@@ -92,7 +92,7 @@ exports[`<LineScaleRandom> > LineScaleRandom should match snapshot 1`] = `
   height: 35px;
   margin: 2px;
   width: 4px;
-  background-color: #ffffff;
+  background-color: currentColor;
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
   -webkit-animation-delay: 0s;

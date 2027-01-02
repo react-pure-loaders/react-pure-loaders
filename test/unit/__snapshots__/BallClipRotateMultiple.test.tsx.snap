@@ -33,7 +33,7 @@ exports[`<BallClipRotateMultiple> > BallClipRotateMultiple should match snapshot
   animation-fill-mode: both;
   -webkit-animation: animation-0 1s 0s ease-in-out infinite;
   animation: animation-0 1s 0s ease-in-out infinite;
-  border: 2px solid #ffffff;
+  border: 2px solid currentColor;
   border-bottom-color: transparent;
   border-radius: 100%;
   border-top-color: transparent;
@@ -49,7 +49,7 @@ exports[`<BallClipRotateMultiple> > BallClipRotateMultiple should match snapshot
   animation-direction: reverse;
   -webkit-animation-duration: 0.5s;
   animation-duration: 0.5s;
-  border-color: #ffffff transparent #ffffff transparent;
+  border-color: currentColor transparent currentColor transparent;
   display: inline-block;
   height: 15px;
   left: -10px;

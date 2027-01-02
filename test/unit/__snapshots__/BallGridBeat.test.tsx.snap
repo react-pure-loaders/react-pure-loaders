@@ -83,7 +83,7 @@ exports[`<BallGridBeat> > BallGridBeat should match snapshot 1`] = `
   height: 15px;
   margin: 2px;
   width: 15px;
-  background-color: #ffffff;
+  background-color: currentColor;
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
   display: inline-block;

@@ -56,7 +56,7 @@ exports[`<BallScaleRippleMultiple> > BallScaleRippleMultiple should match snapsh
   animation-fill-mode: both;
   -webkit-animation: animation-0 1.25s 0s infinite cubic-bezier(.21,.53,.56,.8);
   animation: animation-0 1.25s 0s infinite cubic-bezier(.21,.53,.56,.8);
-  border: 2px solid #ffffff;
+  border: 2px solid currentColor;
   border-radius: 100%;
   height: 50px;
   left: -26px;

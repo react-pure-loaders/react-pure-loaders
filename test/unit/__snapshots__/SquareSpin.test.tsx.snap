@@ -36,7 +36,7 @@ exports[`<SquareSpin> > SquareSpin should match snapshot 1`] = `
   animation-fill-mode: both;
   -webkit-animation: animation-0 3s 0s cubic-bezier(.09,.57,.49,.9) infinite;
   animation: animation-0 3s 0s cubic-bezier(.09,.57,.49,.9) infinite;
-  background: #ffffff;
+  background: currentColor;
   height: 50px;
   width: 50px;
 }

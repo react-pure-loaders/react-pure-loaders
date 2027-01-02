@@ -29,7 +29,7 @@ exports[`<LineScalePulseOut> > LineScalePulseOut should match snapshot 1`] = `
   height: 35px;
   margin: 2px;
   width: 4px;
-  background-color: #ffffff;
+  background-color: currentColor;
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
   -webkit-animation: animation-0 0.9s -0.60s infinite cubic-bezier(.85,.25,.37,.85);

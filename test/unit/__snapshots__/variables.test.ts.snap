@@ -6,6 +6,6 @@ exports[`variables > variables to match snapshot 1`] = `
   "LINE_HEIGHT": "35px",
   "LINE_WIDTH": "4px",
   "MARGIN": "2px",
-  "PRIMARY_COLOR": "#ffffff",
+  "PRIMARY_COLOR": "currentColor",
 }
 `;

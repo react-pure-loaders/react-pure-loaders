@@ -36,7 +36,7 @@ exports[`<BallPulseRound> > BallPulseRound should match snapshot 1`] = `
   height: 10px;
   margin: 2px;
   width: 10px;
-  background-color: #ffffff;
+  background-color: currentColor;
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
   -webkit-animation: animation-0 1.2s infinite ease-in-out;

@@ -9,6 +9,12 @@ const cssRules = () =>
 describe.each(Object.entries(loaders))('<%s>', (_name, Loader) => {
   afterEach(cleanup);
 
+  test('renders when loading is left out', () => {
+    const { container } = render(<Loader />);
+
+    expect(container.firstChild).not.toBeNull();
+  });
+
   test('keeps its markup and CSS rules when it re-renders', () => {
     const { container, rerender } = render(<Loader loading={true} />);
     const markup = container.innerHTML;

@@ -122,10 +122,10 @@ exports[`<BallTrianglePath> > BallTrianglePath should match snapshot 1`] = `
   height: 10px;
   margin: 2px;
   width: 10px;
-  background-color: #ffffff;
+  background-color: currentColor;
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
-  border: 1px solid #ffffff;
+  border: 1px solid currentColor;
   position: absolute;
 }
 
