@@ -20,7 +20,7 @@ export default (color?: string) => ({
   ' > div': {
     ...lines(color),
     ...globalAnimation(),
-    animationDelay: '0',
+    animationDelay: '0s',
     animationIterationCount: 'infinite',
     animationName: ballBeat,
     display: 'inline-block',

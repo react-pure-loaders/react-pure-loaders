@@ -45,7 +45,7 @@ function lineSpinFadeLoader() {
       grid[`> div:nth-of-type(${i})`] = {
         animation: `${lineSpinFade} 1.2s ${delay('0.12s', n, i)} infinite ease-in-out`,
         left: quarter,
-        top: `-${quarter}`,
+        top: `-${quarter}px`,
         transform: 'rotate(45deg)',
       };
     } else if (i === 5) {
@@ -57,8 +57,8 @@ function lineSpinFadeLoader() {
     } else if (i === 6) {
       grid[`> div:nth-of-type(${i})`] = {
         animation: `${lineSpinFade} 1.2s ${delay('0.12s', n, i)} infinite ease-in-out`,
-        left: `-${quarter}`,
-        top: `-${quarter}`,
+        left: `-${quarter}px`,
+        top: `-${quarter}px`,
         transform: 'rotate(-45deg)',
       };
     } else if (i === 7) {
@@ -71,7 +71,7 @@ function lineSpinFadeLoader() {
     } else if (i === 8) {
       grid[`> div:nth-of-type(${i})`] = {
         animation: `${lineSpinFade} 1.2s ${delay('0.12s', n, i)} infinite ease-in-out`,
-        left: `-${quarter}`,
+        left: `-${quarter}px`,
         top: quarter,
         transform: 'rotate(45deg)',
       };

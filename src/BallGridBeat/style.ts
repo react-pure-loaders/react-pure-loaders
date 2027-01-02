@@ -21,6 +21,6 @@ export default (color?: string) => ({
     float: 'left' as 'left',
     animationName: ballGridBeat,
     animationIterationCount: 'infinite',
-    animationDelay: '0',
+    animationDelay: '0s',
   },
 });

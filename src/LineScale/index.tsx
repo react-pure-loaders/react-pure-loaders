@@ -3,7 +3,7 @@ import { jsx } from '@emotion/react';
 import type { BaseProps } from '../types';
 import style from './style';
 
-export default function LineScale({ color, loading }: BaseProps) {
+export default function LineScale({ color, loading = true }: BaseProps) {
   if (loading) {
     return (
       <div css={style(color)}>

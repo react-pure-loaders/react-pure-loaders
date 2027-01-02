@@ -36,7 +36,7 @@ exports[`<TriangleSkewSpin> > TriangleSkewSpin should match snapshot 1`] = `
   animation-fill-mode: both;
   -webkit-animation: animation-0 3s 0s cubic-bezier(.09,.57,.49,.9) infinite;
   animation: animation-0 3s 0s cubic-bezier(.09,.57,.49,.9) infinite;
-  border-bottom: 20px solid #ffffff;
+  border-bottom: 20px solid currentColor;
   border-left: 20px solid transparent;
   border-right: 20px solid transparent;
   height: 0;

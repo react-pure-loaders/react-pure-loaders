@@ -35,11 +35,11 @@ exports[`<BallGridPulse> > BallGridPulse should match snapshot 1`] = `
   height: 15px;
   margin: 2px;
   width: 15px;
-  background-color: #ffffff;
+  background-color: currentColor;
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
-  -webkit-animation-delay: 0;
-  animation-delay: 0;
+  -webkit-animation-delay: 0s;
+  animation-delay: 0s;
   -webkit-animation-iteration-count: infinite;
   animation-iteration-count: infinite;
   -webkit-animation-name: animation-0;
@@ -49,66 +49,66 @@ exports[`<BallGridPulse> > BallGridPulse should match snapshot 1`] = `
 }
 
 .emotion-0>div:nth-of-type(1) {
-  -webkit-animation-delay: 0.3s;
-  animation-delay: 0.3s;
-  -webkit-animation-duration: 1.1s;
-  animation-duration: 1.1s;
+  -webkit-animation-delay: 0.22s;
+  animation-delay: 0.22s;
+  -webkit-animation-duration: 1.28s;
+  animation-duration: 1.28s;
 }
 
 .emotion-0>div:nth-of-type(2) {
-  -webkit-animation-delay: 0.3s;
-  animation-delay: 0.3s;
-  -webkit-animation-duration: 1.1s;
-  animation-duration: 1.1s;
+  -webkit-animation-delay: -0.06s;
+  animation-delay: -0.06s;
+  -webkit-animation-duration: 0.87s;
+  animation-duration: 0.87s;
 }
 
 .emotion-0>div:nth-of-type(3) {
-  -webkit-animation-delay: 0.3s;
-  animation-delay: 0.3s;
-  -webkit-animation-duration: 1.1s;
-  animation-duration: 1.1s;
+  -webkit-animation-delay: 0.57s;
+  animation-delay: 0.57s;
+  -webkit-animation-duration: 1.45s;
+  animation-duration: 1.45s;
 }
 
 .emotion-0>div:nth-of-type(4) {
-  -webkit-animation-delay: 0.3s;
-  animation-delay: 0.3s;
-  -webkit-animation-duration: 1.1s;
-  animation-duration: 1.1s;
+  -webkit-animation-delay: 0.03s;
+  animation-delay: 0.03s;
+  -webkit-animation-duration: 1.12s;
+  animation-duration: 1.12s;
 }
 
 .emotion-0>div:nth-of-type(5) {
-  -webkit-animation-delay: 0.3s;
-  animation-delay: 0.3s;
-  -webkit-animation-duration: 1.1s;
-  animation-duration: 1.1s;
+  -webkit-animation-delay: 0.71s;
+  animation-delay: 0.71s;
+  -webkit-animation-duration: 0.69s;
+  animation-duration: 0.69s;
 }
 
 .emotion-0>div:nth-of-type(6) {
-  -webkit-animation-delay: 0.3s;
-  animation-delay: 0.3s;
-  -webkit-animation-duration: 1.1s;
-  animation-duration: 1.1s;
+  -webkit-animation-delay: -0.17s;
+  animation-delay: -0.17s;
+  -webkit-animation-duration: 1.53s;
+  animation-duration: 1.53s;
 }
 
 .emotion-0>div:nth-of-type(7) {
-  -webkit-animation-delay: 0.3s;
-  animation-delay: 0.3s;
-  -webkit-animation-duration: 1.1s;
-  animation-duration: 1.1s;
+  -webkit-animation-delay: 0.38s;
+  animation-delay: 0.38s;
+  -webkit-animation-duration: 0.94s;
+  animation-duration: 0.94s;
 }
 
 .emotion-0>div:nth-of-type(8) {
-  -webkit-animation-delay: 0.3s;
-  animation-delay: 0.3s;
-  -webkit-animation-duration: 1.1s;
-  animation-duration: 1.1s;
+  -webkit-animation-delay: 0.64s;
+  animation-delay: 0.64s;
+  -webkit-animation-duration: 1.36s;
+  animation-duration: 1.36s;
 }
 
 .emotion-0>div:nth-of-type(9) {
-  -webkit-animation-delay: 0.3s;
-  animation-delay: 0.3s;
-  -webkit-animation-duration: 1.1s;
-  animation-duration: 1.1s;
+  -webkit-animation-delay: 0.11s;
+  animation-delay: 0.11s;
+  -webkit-animation-duration: 0.76s;
+  animation-duration: 0.76s;
 }
 
 <div

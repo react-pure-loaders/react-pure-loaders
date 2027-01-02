@@ -9,17 +9,9 @@ import { PRIMARY_COLOR } from '../../src/variables';
 expect.extend(matchers);
 
 const chance = new Chance();
-const mathCopy = Object.create(global.Math);
 
 describe('<BallGridBeat>', () => {
-  beforeEach(() => {
-    global.Math.random = () => 0.5;
-  });
-
-  afterEach(() => {
-    global.Math = mathCopy;
-    cleanup();
-  });
+  afterEach(cleanup);
 
   test('BallGridBeat should match snapshot', () => {
     const { container } = render(<BallGridBeat loading={true} />);

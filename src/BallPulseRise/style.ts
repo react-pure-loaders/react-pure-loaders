@@ -28,7 +28,7 @@ export default (color?: string) => ({
   ' > div': {
     ...balls(color),
     ...globalAnimation(),
-    animationDelay: '0',
+    animationDelay: '0s',
     animationDuration: '1s',
     animationIterationCount: 'infinite',
     animationTimingFunction: 'cubic-bezier(.15,.46,.9,.6)',
