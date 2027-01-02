@@ -26,7 +26,7 @@
 [![Tweet][twitter-badge]][twitter]
 
 
-React PureComponent loading animations
+React loading animations
 
 ## Demo
 
@@ -45,32 +45,28 @@ npm install @emotion/core react-pure-loaders --save
 ```
 
 ## Usage
+The loaders are function components. You can use them in both function and class components.
+
 Each loader has their own default properties. You can overwrite the defaults by passing props into the loaders.
 Each loader accepts a `loading` prop as a boolean. The loader will not render anything if `loading` is `false`.
 
 ### Example
 
-```js
-import React from 'react';
+```jsx
+import React, { useState } from 'react';
 import { BallBeat } from 'react-pure-loaders';
 
-class AwesomeComponent extends React.Component {
-  constructor(props) {
-    super(props);
-    this.state = {
-      loading: true
-    }
-  }
-  render() {
-    return (
-      <div>
-        <BallBeat
-          color={'#123abc'}
-          loading={this.state.loading}
-        />
-      </div>
-    )
-  }
+function AwesomeComponent() {
+  const [loading, setLoading] = useState(true);
+
+  return (
+    <div>
+      <BallBeat color="#123abc" loading={loading} />
+      <button type="button" onClick={() => setLoading(false)}>
+        Stop loading
+      </button>
+    </div>
+  );
 }
 ```
 
